@@ -14,7 +14,7 @@ import { SiteLayout } from "@/components/site/SiteLayout";
 const TITLE = "Regras e Condições da Mentoria";
 const DESCRIPTION =
   "Conheça as regras de agendamento, pagamento, reagendamento, cancelamento, privacidade e utilização da Mentoria da Fran.";
-const LAST_UPDATED = "27 de setembro de 2026";
+const LAST_UPDATED = "27 de novembro de 2026";
 
 const NAVIGATION: readonly LegalNavItem[] = [
   { id: "agendamento", label: "1. Agendamento e reserva" },
@@ -139,10 +139,17 @@ function RulesPage() {
           <LegalParagraph>
             O mentorado é responsável por comparecer na data e horário acordados.
           </LegalParagraph>
-          <LegalHighlight>A reserva do horário ocorre mediante confirmação do pagamento.</LegalHighlight>
+          <LegalHighlight>
+            A reserva do horário ocorre mediante confirmação do pagamento.
+          </LegalHighlight>
         </LegalSection>
 
         <LegalSection id="duracao" title="2. Duração das sessões">
+          <LegalParagraph>
+            Na Mentoria Social, todos os encontros são individuais, on-line e têm duração de 30
+            minutos. A Sessão Avulsa Social inclui um encontro por R$ 49,90. O Acompanhamento Mensal
+            Social inclui quatro encontros, com acompanhamento semanal, por R$ 179,90.
+          </LegalParagraph>
           <LegalParagraph>
             As sessões possuem duração aproximada entre 30 e 60 minutos, conforme a modalidade
             contratada, o objetivo do encontro e as necessidades identificadas durante a mentoria.
@@ -175,8 +182,8 @@ function RulesPage() {
           </LegalParagraph>
           <LegalSubheading>Situações excepcionais</LegalSubheading>
           <LegalParagraph>
-            Independentemente do prazo de 48 horas, pedidos de reagendamento relacionados às seguintes
-            situações poderão receber tratamento excepcional:
+            Independentemente do prazo de 48 horas, pedidos de reagendamento relacionados às
+            seguintes situações poderão receber tratamento excepcional:
           </LegalParagraph>
           <LegalList items={EXCEPTIONAL_REASONS} />
           <LegalParagraph>
@@ -217,12 +224,12 @@ function RulesPage() {
           <LegalSubheading>Direito de arrependimento</LegalSubheading>
           <LegalParagraph>
             Nas contratações realizadas pela internet, por WhatsApp ou por outro meio fora de
-            estabelecimento comercial, será respeitado o direito de arrependimento previsto no artigo
-            49 do Código de Defesa do Consumidor, quando aplicável.
+            estabelecimento comercial, será respeitado o direito de arrependimento previsto no
+            artigo 49 do Código de Defesa do Consumidor, quando aplicável.
           </LegalParagraph>
           <LegalParagraph>
-            O artigo 49 da Lei nº 8.078/1990 estabelece prazo de 7 dias para o exercício do direito de
-            arrependimento nas hipóteses previstas pela legislação.
+            O artigo 49 da Lei nº 8.078/1990 estabelece prazo de 7 dias para o exercício do direito
+            de arrependimento nas hipóteses previstas pela legislação.
           </LegalParagraph>
           <LegalExternalLink href="https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm">
             Código de Defesa do Consumidor - Lei nº 8.078/1990
@@ -234,13 +241,13 @@ function RulesPage() {
             reservada.
           </LegalParagraph>
           <LegalParagraph>
-            Essa regra existe em razão da reserva exclusiva do horário e da limitação de possibilidade
-            de disponibilização desse período para outro mentorado.
+            Essa regra existe em razão da reserva exclusiva do horário e da limitação de
+            possibilidade de disponibilização desse período para outro mentorado.
           </LegalParagraph>
           <LegalSubheading>Exceções</LegalSubheading>
           <LegalParagraph>
-            Pedidos relacionados às seguintes circunstâncias poderão ser avaliados para reagendamento
-            ou reembolso, conforme o caso:
+            Pedidos relacionados às seguintes circunstâncias poderão ser avaliados para
+            reagendamento ou reembolso, conforme o caso:
           </LegalParagraph>
           <LegalList
             items={[
@@ -261,18 +268,19 @@ function RulesPage() {
             avaliados de maneira individual, razoável e transparente.
           </LegalParagraph>
           <LegalHighlight>
-            Nenhuma das condições previstas nesta política limita direitos obrigatórios assegurados ao
-            consumidor pela legislação brasileira.
+            Nenhuma das condições previstas nesta política limita direitos obrigatórios assegurados
+            ao consumidor pela legislação brasileira.
           </LegalHighlight>
         </LegalSection>
 
         <LegalSection id="ausencia" title="5. Ausência na sessão">
           <LegalParagraph>
-            O não comparecimento à sessão sem comunicação prévia será considerado ausência ou no-show.
+            O não comparecimento à sessão sem comunicação prévia será considerado ausência ou
+            no-show.
           </LegalParagraph>
           <LegalParagraph>
-            Como regra geral, sessões não comparecidas sem aviso prévio serão consideradas utilizadas,
-            uma vez que o horário permaneceu reservado exclusivamente para o mentorado.
+            Como regra geral, sessões não comparecidas sem aviso prévio serão consideradas
+            utilizadas, uma vez que o horário permaneceu reservado exclusivamente para o mentorado.
           </LegalParagraph>
           <LegalParagraph>
             Situações excepcionais relacionadas à saúde, condições climáticas ou eventos externos
@@ -283,20 +291,26 @@ function RulesPage() {
 
         <LegalSection id="planos" title="6. Planos de acompanhamento">
           <LegalParagraph>
-            Os planos de acompanhamento possuem período próprio de utilização e condições apresentadas
-            no momento da contratação.
+            Os planos sociais seguem as regras gerais de agendamento, pagamento, cancelamento e
+            reagendamento desta página. Os encontros acontecem durante a semana, conforme a
+            disponibilidade real da agenda. Não existe um limite fixo de vagas sociais nem exigência
+            de comprovação de renda.
           </LegalParagraph>
           <LegalParagraph>
-            As sessões incluídas no plano devem ser utilizadas durante o período correspondente, salvo
-            acordo diferente entre as partes.
+            Os planos de acompanhamento possuem período próprio de utilização e condições
+            apresentadas no momento da contratação.
+          </LegalParagraph>
+          <LegalParagraph>
+            As sessões incluídas no plano devem ser utilizadas durante o período correspondente,
+            salvo acordo diferente entre as partes.
           </LegalParagraph>
           <LegalParagraph>
             É responsabilidade do mentorado realizar os agendamentos dentro do período disponível.
           </LegalParagraph>
           <LegalParagraph>
             Caso seja solicitado o cancelamento de um plano após o início do acompanhamento, serão
-            considerados os serviços já efetivamente prestados e os direitos previstos pela legislação
-            aplicável para análise de eventual restituição.
+            considerados os serviços já efetivamente prestados e os direitos previstos pela
+            legislação aplicável para análise de eventual restituição.
           </LegalParagraph>
         </LegalSection>
 
@@ -309,8 +323,8 @@ function RulesPage() {
             plano contratado.
           </LegalParagraph>
           <LegalParagraph>
-            Enquanto o pagamento estiver pendente, o horário selecionado poderá permanecer disponível
-            para outras pessoas.
+            Enquanto o pagamento estiver pendente, o horário selecionado poderá permanecer
+            disponível para outras pessoas.
           </LegalParagraph>
           <LegalParagraph>
             Eventuais descontos, condições especiais ou valores promocionais serão válidos
@@ -334,14 +348,14 @@ function RulesPage() {
         <LegalSection id="resultados" title="9. Resultados da mentoria">
           <LegalParagraph>
             A mentoria oferece orientação, estratégia, acompanhamento e apoio profissional, mas não
-            representa promessa ou garantia de contratação, promoção, aprovação em processo seletivo,
-            aumento salarial, recolocação profissional ou qualquer resultado específico.
+            representa promessa ou garantia de contratação, promoção, aprovação em processo
+            seletivo, aumento salarial, recolocação profissional ou qualquer resultado específico.
           </LegalParagraph>
           <LegalParagraph>
-            Resultados profissionais dependem de diversos fatores externos, incluindo características
-            do mercado, critérios de empresas contratantes, disponibilidade de oportunidades,
-            experiência profissional do mentorado e aplicação das estratégias discutidas durante o
-            acompanhamento.
+            Resultados profissionais dependem de diversos fatores externos, incluindo
+            características do mercado, critérios de empresas contratantes, disponibilidade de
+            oportunidades, experiência profissional do mentorado e aplicação das estratégias
+            discutidas durante o acompanhamento.
           </LegalParagraph>
         </LegalSection>
 
@@ -356,7 +370,8 @@ function RulesPage() {
           <LegalParagraph>
             Materiais, documentos, modelos, apresentações, roadmaps, exercícios, guias, templates e
             outros conteúdos desenvolvidos ou disponibilizados pela Mentoria da Fran destinam-se
-            exclusivamente ao uso pessoal do mentorado, salvo indicação expressa em sentido contrário.
+            exclusivamente ao uso pessoal do mentorado, salvo indicação expressa em sentido
+            contrário.
           </LegalParagraph>
           <LegalParagraph>
             Não é permitida a comercialização, reprodução integral, distribuição pública, revenda ou
@@ -384,8 +399,8 @@ function RulesPage() {
 
         <LegalSection id="alteracoes" title="Alterações destas condições">
           <LegalParagraph>
-            Estas condições poderão ser atualizadas para refletir mudanças na prestação dos serviços,
-            processos internos ou legislação aplicável.
+            Estas condições poderão ser atualizadas para refletir mudanças na prestação dos
+            serviços, processos internos ou legislação aplicável.
           </LegalParagraph>
           <LegalParagraph>A versão vigente estará sempre disponível no site.</LegalParagraph>
           <LegalParagraph>

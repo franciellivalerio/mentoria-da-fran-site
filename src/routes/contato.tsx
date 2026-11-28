@@ -6,12 +6,12 @@ import { PageIntro, SiteLayout } from "@/components/site/SiteLayout";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
+import { AVAILABLE_DAYS, AVAILABLE_TIMES, whatsappUrl } from "@/lib/contact";
 
 const TITLE = "Contato — Mentoria da Fran";
 const DESC =
   "Entre em contato com a Fran para dúvidas, parcerias, convites ou informações sobre a mentoria de carreira.";
 
-const WHATSAPP_NUMBER = "5521990585036";
 const CONTACT_EMAIL = "franciellivaleriodeoliveira@gmail.com";
 
 const INTERESTS = [
@@ -27,8 +27,6 @@ const INTERESTS = [
   "Transição de carreira",
 ] as const;
 
-const AVAILABLE_DAYS = ["Segunda-feira", "Terça-feira", "Quarta-feira", "Quinta-feira"] as const;
-const AVAILABLE_TIMES = ["19h", "20h", "21h"] as const;
 const MENTORSHIP_PLANS = [
   {
     name: "Sessão avulsa",
@@ -101,18 +99,6 @@ export const Route = createFileRoute("/contato")({
   }),
   component: ContatoPage,
 });
-
-function whatsappUrl(message: string) {
-  const encodedMessage = encodeURIComponent(message);
-  const { maxTouchPoints, userAgent } = window.navigator;
-  const isMobileDevice =
-    /Android|iPhone|iPad|iPod/i.test(userAgent) ||
-    (maxTouchPoints > 1 && /Macintosh/i.test(userAgent));
-
-  return isMobileDevice
-    ? `https://wa.me/${WHATSAPP_NUMBER}?text=${encodedMessage}`
-    : `https://web.whatsapp.com/send?phone=${WHATSAPP_NUMBER}&text=${encodedMessage}`;
-}
 
 function ContatoPage() {
   const { assunto, plano } = Route.useSearch();
@@ -232,11 +218,7 @@ function GeneralContactPage() {
   );
 }
 
-function MentorshipContactPage({
-  initialPlan,
-}: {
-  initialPlan?: MentorshipPlanName | undefined;
-}) {
+function MentorshipContactPage({ initialPlan }: { initialPlan?: MentorshipPlanName | undefined }) {
   const [noProfession, setNoProfession] = useState(false);
   const [noLinkedin, setNoLinkedin] = useState(false);
   const [formError, setFormError] = useState<string | null>(null);

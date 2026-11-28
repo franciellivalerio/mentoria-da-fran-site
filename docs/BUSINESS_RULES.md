@@ -45,6 +45,16 @@ Este é o plano marcado como “Mais procurado”.
 - preparação para entrevistas;
 - acompanhamento de processos seletivos.
 
+## Mentoria Social
+
+- Sessão Avulsa Social: R$ 49,90 por um encontro individual e on-line de 30 minutos (referência convencional: R$ 99,90).
+- Acompanhamento Mensal Social: R$ 179,90 por quatro encontros individuais e on-line de 30 minutos, com acompanhamento semanal (referência convencional: R$ 249,90).
+- Mesma metodologia, personalização, qualidade dos materiais e suporte conforme a modalidade contratada.
+- Atendimento durante a semana, sujeito à disponibilidade real da agenda; não há limite fixo de vagas, comprovação de renda, seleção ou prazo máximo de permanência.
+- Aplicam-se as regras gerais de pagamento, cancelamento e reagendamento.
+- O formulário de `/mentoria-social` pede nome, e-mail, WhatsApp, momento profissional, interesses, dias e horários, plano e aceite legal. Área, LinkedIn, motivação e objetivo são opcionais. Não solicita dados financeiros sensíveis.
+- A mensagem de WhatsApp identifica `origin=mentoria_social`, `modality=social`, plano social e `sourcePage=/mentoria-social`.
+
 ## Agendamento e pagamento
 
 - A data e o horário escolhidos não confirmam sozinhos a sessão.
@@ -138,7 +148,7 @@ Um valor de `plano` recebido pela URL só é aceito se coincidir exatamente com 
 - Mobile usa `wa.me`; desktop usa WhatsApp Web.
 - O usuário precisa revisar e enviar a mensagem; o site não faz envio automático.
 
-Fonte: `MentorshipContactPage`, `validateSearch` e `whatsappUrl` em `src/routes/contato.tsx`.
+Fonte: `MentorshipContactPage` e `validateSearch` em `src/routes/contato.tsx`; `whatsappUrl` em `src/lib/contact.ts`.
 
 ## Privacidade
 

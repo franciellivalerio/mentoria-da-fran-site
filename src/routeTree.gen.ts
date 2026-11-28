@@ -13,6 +13,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as ContatoRouteImport } from './routes/contato'
 import { Route as FaqRouteImport } from './routes/faq'
 import { Route as MentoriaRouteImport } from './routes/mentoria'
+import { Route as MentoriaSocialRouteImport } from './routes/mentoria-social'
 import { Route as PlanosRouteImport } from './routes/planos'
 import { Route as PrivacidadeRouteImport } from './routes/privacidade'
 import { Route as RegrasECondicoesRouteImport } from './routes/regras-e-condicoes'
@@ -37,6 +38,11 @@ const MentoriaRoute = MentoriaRouteImport.update({
   path: '/mentoria',
   getParentRoute: () => rootRouteImport,
 } as any)
+const MentoriaSocialRoute = MentoriaSocialRouteImport.update({
+  id: '/mentoria-social',
+  path: '/mentoria-social',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const PlanosRoute = PlanosRouteImport.update({
   id: '/planos',
   path: '/planos',
@@ -58,6 +64,7 @@ export interface FileRoutesByFullPath {
   '/contato': typeof ContatoRoute
   '/faq': typeof FaqRoute
   '/mentoria': typeof MentoriaRoute
+  '/mentoria-social': typeof MentoriaSocialRoute
   '/planos': typeof PlanosRoute
   '/privacidade': typeof PrivacidadeRoute
   '/regras-e-condicoes': typeof RegrasECondicoesRoute
@@ -67,6 +74,7 @@ export interface FileRoutesByTo {
   '/contato': typeof ContatoRoute
   '/faq': typeof FaqRoute
   '/mentoria': typeof MentoriaRoute
+  '/mentoria-social': typeof MentoriaSocialRoute
   '/planos': typeof PlanosRoute
   '/privacidade': typeof PrivacidadeRoute
   '/regras-e-condicoes': typeof RegrasECondicoesRoute
@@ -77,6 +85,7 @@ export interface FileRoutesById {
   '/contato': typeof ContatoRoute
   '/faq': typeof FaqRoute
   '/mentoria': typeof MentoriaRoute
+  '/mentoria-social': typeof MentoriaSocialRoute
   '/planos': typeof PlanosRoute
   '/privacidade': typeof PrivacidadeRoute
   '/regras-e-condicoes': typeof RegrasECondicoesRoute
@@ -88,6 +97,7 @@ export interface FileRouteTypes {
     | '/contato'
     | '/faq'
     | '/mentoria'
+    | '/mentoria-social'
     | '/planos'
     | '/privacidade'
     | '/regras-e-condicoes'
@@ -97,6 +107,7 @@ export interface FileRouteTypes {
     | '/contato'
     | '/faq'
     | '/mentoria'
+    | '/mentoria-social'
     | '/planos'
     | '/privacidade'
     | '/regras-e-condicoes'
@@ -106,6 +117,7 @@ export interface FileRouteTypes {
     | '/contato'
     | '/faq'
     | '/mentoria'
+    | '/mentoria-social'
     | '/planos'
     | '/privacidade'
     | '/regras-e-condicoes'
@@ -116,6 +128,7 @@ export interface RootRouteChildren {
   ContatoRoute: typeof ContatoRoute
   FaqRoute: typeof FaqRoute
   MentoriaRoute: typeof MentoriaRoute
+  MentoriaSocialRoute: typeof MentoriaSocialRoute
   PlanosRoute: typeof PlanosRoute
   PrivacidadeRoute: typeof PrivacidadeRoute
   RegrasECondicoesRoute: typeof RegrasECondicoesRoute
@@ -151,6 +164,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof MentoriaRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/mentoria-social': {
+      id: '/mentoria-social'
+      path: '/mentoria-social'
+      fullPath: '/mentoria-social'
+      preLoaderRoute: typeof MentoriaSocialRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/planos': {
       id: '/planos'
       path: '/planos'
@@ -180,6 +200,7 @@ const rootRouteChildren: RootRouteChildren = {
   ContatoRoute: ContatoRoute,
   FaqRoute: FaqRoute,
   MentoriaRoute: MentoriaRoute,
+  MentoriaSocialRoute: MentoriaSocialRoute,
   PlanosRoute: PlanosRoute,
   PrivacidadeRoute: PrivacidadeRoute,
   RegrasECondicoesRoute: RegrasECondicoesRoute,

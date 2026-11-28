@@ -5,6 +5,7 @@ import { useEffect, useState, type ReactNode } from "react";
 const NAV = [
   { to: "/mentoria", label: "Mentoria", search: {} },
   { to: "/planos", label: "Planos e Valores", search: {} },
+  { to: "/mentoria-social", label: "Mentoria Social", search: {} },
   { to: "/faq", label: "FAQ", search: {} },
   { to: "/contato", label: "Contato", search: {} },
 ] as const;
@@ -68,7 +69,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
               </span>
             </span>
           </Link>
-          <div className="hidden items-center gap-7 text-sm text-muted-foreground md:flex">
+          <div className="hidden items-center gap-4 text-sm text-muted-foreground lg:flex">
             {NAV.map((n) => (
               <Link
                 key={n.to}
@@ -99,7 +100,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
               Quero fazer mentoria
             </Link>
             <button
-              className="grid size-9 place-items-center rounded-xl text-foreground transition-colors hover:bg-accent md:hidden"
+              className="grid size-9 place-items-center rounded-xl text-foreground transition-colors hover:bg-accent lg:hidden"
               onClick={() => setOpen((v) => !v)}
               aria-label="Menu"
             >
@@ -108,7 +109,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
           </div>
         </nav>
         {open && (
-          <div className="surface mt-2 flex flex-col gap-1 rounded-2xl p-3 md:hidden">
+          <div className="surface mt-2 flex flex-col gap-1 rounded-2xl p-3 lg:hidden">
             {NAV.map((n) => (
               <Link
                 key={n.to}

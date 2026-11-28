@@ -20,12 +20,13 @@ O alvo Cloudflare anterior foi substituído. `vite.config.ts` desabilita explici
 
 **Estado:** implementada como deep link; não é uma integração por API.
 
-- Número público definido na constante `WHATSAPP_NUMBER` de `src/routes/contato.tsx`.
+- Número público definido na constante `WHATSAPP_NUMBER` de `src/lib/contact.ts`.
 - Mobile abre `https://wa.me/...`.
 - Desktop abre `https://web.whatsapp.com/send`.
 - A mensagem é montada no navegador e codificada com `encodeURIComponent`.
 - Não há WhatsApp Business API, webhook, automação de envio, confirmação de entrega ou armazenamento.
 - O usuário ainda precisa estar conectado e confirmar o envio.
+- O formulário social usa o mesmo deep link e envia mensagem própria com modalidade, plano e origem identificados.
 
 ## Gmail
 

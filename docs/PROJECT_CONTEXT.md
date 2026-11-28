@@ -1,6 +1,6 @@
 # Contexto do projeto
 
-> Revisão do estado atual: 26 de outubro de 2026.
+> Revisão do estado atual: 27 de novembro de 2026.
 
 ## Fonte de verdade
 
@@ -63,6 +63,7 @@ Versões e dependências exatas estão em `package.json` e `bun.lock`.
 | `/` | Home, proposta de valor, trajetória, credenciais, áreas de atuação, resumo de planos e benefícios. |
 | `/mentoria` | Metodologia, fases e formato prático da mentoria. |
 | `/planos` | Planos, valores, benefícios e acesso ao formulário com plano pré-selecionado. |
+| `/mentoria-social` | Modalidade social, valores, FAQ e formulário próprio com plano pré-selecionável. |
 | `/faq` | Perguntas frequentes. |
 | `/contato` | Contato geral por composição de e-mail no Gmail. |
 | `/contato?assunto=mentoria` | Formulário completo de interesse em mentoria com saída para WhatsApp. |
@@ -92,7 +93,11 @@ O visitante informa nome e mensagem. O navegador abre o compositor web do Gmail 
 
 ### Interesse em mentoria
 
-O visitante preenche dados pessoais e profissionais, interesses, disponibilidade, plano e aceite legal. O navegador monta uma mensagem legível, codifica com `encodeURIComponent` e abre WhatsApp App no mobile ou WhatsApp Web no desktop. O envio final depende da ação do visitante. Implementação: `MentorshipContactPage` e `whatsappUrl` em `src/routes/contato.tsx`.
+O visitante preenche dados pessoais e profissionais, interesses, disponibilidade, plano e aceite legal. O navegador monta uma mensagem legível, codifica com `encodeURIComponent` e abre WhatsApp App no mobile ou WhatsApp Web no desktop. O envio final depende da ação do visitante. Implementação: `MentorshipContactPage` em `src/routes/contato.tsx` e `whatsappUrl` em `src/lib/contact.ts`.
+
+### Interesse na Mentoria Social
+
+O visitante preenche o formulário de `/mentoria-social`; os botões dos planos pré-selecionam a opção correspondente. A mensagem para WhatsApp inclui a modalidade, o plano, a origem e a página. O site não armazena os dados nem confirma o envio. A URL de contato e a disponibilidade são compartilhadas com o formulário convencional em `src/lib/contact.ts`.
 
 ### Tema
 

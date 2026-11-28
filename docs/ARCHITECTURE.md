@@ -61,6 +61,7 @@ Arquivos de configuração relevantes: `vite.config.ts`, `netlify.toml`, `tsconf
 - Cada página fica em `src/routes` e declara seus metadados com `head`.
 - `src/routes/__root.tsx` fornece HTML raiz, CSS, fontes, metadados sociais globais, página 404, error boundary, `QueryClientProvider` e `Toaster`.
 - `src/components/site/SiteLayout.tsx` fornece header, navegação responsiva, alternância de tema, footer, `PageIntro` e `CtaBand`.
+- `src/components/site/SocialMentorshipForm.tsx` contém o formulário específico da Mentoria Social; `src/lib/contact.ts` compartilha a disponibilidade e o deep link de WhatsApp com o formulário convencional.
 - `src/components/site/LegalDocument.tsx` padroniza documentos legais e sua navegação interna.
 - `CareerStrategyMapVisual.tsx` e `TransformationMapVisual.tsx` são elementos editoriais da home.
 
@@ -71,6 +72,7 @@ O estado é local e efêmero:
 - React `useState` controla menu, tema, mensagens de validação e checkboxes “não possuo”;
 - formulários são lidos com `FormData` somente no submit;
 - parâmetros `assunto` e `plano` definem o fluxo e a pré-seleção em `/contato`;
+- o plano social selecionado em `/mentoria-social` é estado local; dados do formulário são lidos no envio para compor a mensagem de WhatsApp;
 - `localStorage` guarda apenas `mentoria-theme`;
 - não há store global de negócio nem cache de API em uso.
 

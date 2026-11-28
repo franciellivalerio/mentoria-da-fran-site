@@ -128,6 +128,15 @@ function PlanosPage() {
             </div>
           ))}
         </div>
+        <p className="reading-copy mt-9 text-center text-muted-foreground">
+          Precisa de condições mais acessíveis para investir no seu desenvolvimento profissional?{" "}
+          <Link
+            to="/mentoria-social"
+            className="font-semibold text-primary underline underline-offset-4 hover:text-foreground"
+          >
+            Conheça nossa modalidade social.
+          </Link>
+        </p>
       </section>
     </SiteLayout>
   );

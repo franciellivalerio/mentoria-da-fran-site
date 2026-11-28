@@ -322,10 +322,31 @@ function Index() {
             ].map(([name, description]) => (
               <div key={name} className="glass-card rounded-2xl px-5 py-4">
                 <h3 className="font-display text-lg font-semibold text-heading">{name}</h3>
-                <p className="mt-1 text-base leading-relaxed text-muted-foreground">{description}</p>
+                <p className="mt-1 text-base leading-relaxed text-muted-foreground">
+                  {description}
+                </p>
               </div>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+        <div className="glass-card rounded-[1.75rem] px-7 py-9 sm:px-9 md:px-12 md:py-11">
+          <span className="eyebrow text-primary">Mentoria Social</span>
+          <h2 className="mt-4 font-display text-2xl font-semibold md:text-3xl">
+            Sua carreira merece oportunidades.
+          </h2>
+          <p className="reading-copy mt-3 max-w-[62ch] text-muted-foreground">
+            Conheça a Mentoria Social, uma modalidade de acompanhamento profissional com condições
+            mais acessíveis para quem deseja investir no próprio desenvolvimento.
+          </p>
+          <Link
+            to="/mentoria-social"
+            className="secondary-button mt-6 inline-flex rounded-xl px-6 py-3 text-sm font-semibold transition-all hover:-translate-y-0.5"
+          >
+            Conhecer a Mentoria Social
+          </Link>
         </div>
       </section>
 

@@ -18,7 +18,7 @@ Hoje os dados estão coerentes, mas alterações futuras podem divergir. Antes d
 
 ### 2. Definir estratégia para destinos de contato
 
-`WHATSAPP_NUMBER` e `CONTACT_EMAIL` estão definidos diretamente em `src/routes/contato.tsx`. O antigo `VITE_WHATSAPP_NUMBER` documentado no repositório não era consumido pelo código e foi removido das instruções ativas.
+`WHATSAPP_NUMBER` está em `src/lib/contact.ts` e `CONTACT_EMAIL` em `src/routes/contato.tsx`. O antigo `VITE_WHATSAPP_NUMBER` documentado no repositório não era consumido pelo código e foi removido das instruções ativas.
 
 Decisão necessária: manter constantes públicas no código ou centralizá-las em configuração pública. Nunca tratar `VITE_*` como segredo.
 

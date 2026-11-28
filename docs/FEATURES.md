@@ -7,6 +7,7 @@
 - navegação responsiva com menu mobile;
 - header sticky e footer com links institucionais e legais;
 - páginas públicas para home, mentoria, planos, FAQ, contato, privacidade e regras;
+- página de Mentoria Social com propósito, público, desenvolvimento, dois planos, jornada, formulário e FAQ;
 - página 404 e error boundary no cliente;
 - fallback HTML para erros catastróficos de SSR.
 
@@ -40,6 +41,15 @@ Fonte: `src/routes/mentoria.tsx`.
 - CTA que abre o formulário de mentoria e pré-seleciona o plano correspondente.
 
 Fonte: `src/routes/planos.tsx`.
+
+### Mentoria Social
+
+- Sessão Avulsa Social (R$ 49,90) e Acompanhamento Mensal Social (R$ 179,90), ambos com encontros de 30 minutos;
+- acesso pela navegação, home, página de planos e rodapé;
+- formulário próprio com seleção automática do plano, múltiplos interesses e disponibilidade compartilhada com o formulário convencional;
+- WhatsApp com mensagem específica e identificação de origem; nenhum dado é armazenado pelo site.
+
+Fonte: `src/routes/mentoria-social.tsx`, `src/components/site/SocialMentorshipForm.tsx` e `src/lib/contact.ts`.
 
 ### Contato geral
 

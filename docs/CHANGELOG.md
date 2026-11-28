@@ -2,6 +2,13 @@
 
 Este histórico usa apenas datas e commits disponíveis no Git. Não há tags ou versões semânticas; por isso as mudanças são agrupadas por data, sem números de versão inventados.
 
+## 27 de novembro de 2026 — Mentoria Social
+
+- nova página `/mentoria-social` com planos sociais, jornada, FAQ e formulário próprio;
+- mensagem de WhatsApp identifica modalidade, plano e origem; disponibilidade e destino compartilhados com o formulário convencional;
+- novos acessos pela home, navegação, página de planos e rodapé;
+- regras e condições ampliadas para a modalidade social, sem alterar os planos convencionais.
+
 ## 26 de outubro de 2026 — identidade da aba do navegador
 
 - substituição do favicon padrão do template pelo monograma “F” da Mentoria da Fran;
