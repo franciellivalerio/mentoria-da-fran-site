@@ -83,7 +83,6 @@ export function SocialMentorshipForm({
     const email = String(data.get("email") ?? "").trim();
     const linkedin = String(data.get("linkedin") ?? "").trim();
     const moment = String(data.get("professionalMoment") ?? "").trim();
-    const area = String(data.get("area") ?? "").trim();
     const goal = String(data.get("goal") ?? "").trim();
     const interests = selected(data, "interests");
     const motivations = selected(data, "socialMotivation");
@@ -116,7 +115,6 @@ export function SocialMentorshipForm({
       `👤 *Nome*\n${name}`,
       `📧 *E-mail*\n${email}`,
       `💼 *Momento profissional*\n${moment}`,
-      ...(area ? [`🎓 *Profissão ou área de interesse*\n${area}`] : []),
       `🔗 *LinkedIn*\n${noLinkedin ? "Não possuo" : linkedin}`,
       `🎯 *Principais interesses*\n${interests.join(", ")}`,
       ...(motivations.length
@@ -191,33 +189,33 @@ export function SocialMentorshipForm({
                   className={inputClass}
                 />
               </div>
-              <div className="space-y-2 sm:col-span-2 sm:max-w-xl">
-                <Label htmlFor="social-linkedin">
-                  LinkedIn <span className="text-primary">*</span>
-                </Label>
-                <Input
-                  id="social-linkedin"
-                  name="linkedin"
-                  type="url"
-                  inputMode="url"
-                  required={!noLinkedin}
-                  disabled={noLinkedin}
-                  placeholder="https://linkedin.com/in/seu-perfil"
-                  className={`${inputClass} disabled:cursor-not-allowed disabled:bg-muted disabled:opacity-60`}
-                />
-                <label className="mt-2 inline-flex cursor-pointer items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-foreground">
-                  <input
-                    type="checkbox"
-                    checked={noLinkedin}
-                    onChange={(event) => setNoLinkedin(event.target.checked)}
-                    className="size-4 accent-primary"
-                  />
-                  Não possuo LinkedIn
-                </label>
-              </div>
             </div>
           </fieldset>
           <div className="grid gap-5 sm:grid-cols-2">
+            <div className="space-y-2">
+              <Label htmlFor="social-linkedin">
+                LinkedIn <span className="text-primary">*</span>
+              </Label>
+              <Input
+                id="social-linkedin"
+                name="linkedin"
+                type="url"
+                inputMode="url"
+                required={!noLinkedin}
+                disabled={noLinkedin}
+                placeholder="https://linkedin.com/in/seu-perfil"
+                className={`${inputClass} disabled:cursor-not-allowed disabled:bg-muted disabled:opacity-60`}
+              />
+              <label className="mt-2 inline-flex cursor-pointer items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-foreground">
+                <input
+                  type="checkbox"
+                  checked={noLinkedin}
+                  onChange={(event) => setNoLinkedin(event.target.checked)}
+                  className="size-4 accent-primary"
+                />
+                Não possuo LinkedIn
+              </label>
+            </div>
             <div className="space-y-2">
               <Label htmlFor="social-moment">
                 Momento profissional <span className="text-primary">*</span>
@@ -236,13 +234,6 @@ export function SocialMentorshipForm({
                   <option key={item}>{item}</option>
                 ))}
               </select>
-            </div>
-            <div className="space-y-2">
-              <Label htmlFor="social-area">
-                Profissão ou área de interesse{" "}
-                <span className="text-sm font-normal text-muted-foreground">(opcional)</span>
-              </Label>
-              <Input id="social-area" name="area" className={inputClass} />
             </div>
           </div>
           <fieldset aria-required="true">

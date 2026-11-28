@@ -4,6 +4,7 @@ Este histórico usa apenas datas e commits disponíveis no Git. Não há tags ou
 
 ## 27 de novembro de 2026 — Mentoria Social
 
+- remoção do campo de profissão ou área de interesse da Mentoria Social e alinhamento dos campos LinkedIn e momento profissional;
 - títulos principais da home ampliados e posicionados acima dos cards para tornar a divisão entre seções mais clara;
 - remoção do rodapé técnico de origem, modalidade e plano da mensagem de WhatsApp da Mentoria Social;
 - campo LinkedIn obrigatório no formulário social, com opção “Não possuo LinkedIn”;

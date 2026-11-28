@@ -52,7 +52,7 @@ Este é o plano marcado como “Mais procurado”.
 - Mesma metodologia, personalização, qualidade dos materiais e suporte conforme a modalidade contratada.
 - Atendimento durante a semana, sujeito à disponibilidade real da agenda; não há limite fixo de vagas, comprovação de renda, seleção ou prazo máximo de permanência.
 - Aplicam-se as regras gerais de pagamento, cancelamento e reagendamento.
-- O formulário de `/mentoria-social` pede nome, e-mail, LinkedIn (ou indicação “Não possuo LinkedIn”), momento profissional, interesses, dias e horários, plano e aceite legal. Área, motivação e objetivo são opcionais. O número de WhatsApp não é solicitado: o contato ocorre pelo aplicativo usado para abrir a mensagem. Não solicita dados financeiros sensíveis.
+- O formulário de `/mentoria-social` pede nome, e-mail, LinkedIn (ou indicação “Não possuo LinkedIn”), momento profissional, interesses, dias e horários, plano e aceite legal. Motivação e objetivo são opcionais. O número de WhatsApp e a profissão ou área de interesse não são solicitados. O contato ocorre pelo aplicativo usado para abrir a mensagem. Não solicita dados financeiros sensíveis.
 - O formulário mantém campos internos de origem e modalidade. Na mensagem de WhatsApp, a origem é identificada de forma legível como Mentoria Social e pelo plano social escolhido, sem exibir códigos técnicos ou caminho da página.
 
 ## Agendamento e pagamento
