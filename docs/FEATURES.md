@@ -21,6 +21,7 @@ Fontes: `src/components/site/SiteLayout.tsx`, `src/routes` e `src/server.ts`.
 - credenciais técnicas, de carreira e institucionais;
 - oito frentes de atuação;
 - resumo dos formatos sem exibir preço, com CTA para planos e valores;
+- títulos de seção destacados fora dos cards para facilitar a leitura da trajetória, áreas de atuação, planos, Mentoria Social, método e benefícios;
 - resumo da metodologia e benefícios.
 
 Fonte: `src/routes/index.tsx`, `CareerStrategyMapVisual.tsx` e `TransformationMapVisual.tsx`.
@@ -47,6 +48,7 @@ Fonte: `src/routes/planos.tsx`.
 - Sessão Avulsa Social (R$ 49,90) e Acompanhamento Mensal Social (R$ 179,90), ambos com encontros de 30 minutos;
 - acesso pela navegação, home, página de planos e rodapé;
 - formulário próprio com seleção automática do plano, múltiplos interesses e disponibilidade compartilhada com o formulário convencional;
+- LinkedIn obrigatório ou declaração “Não possuo LinkedIn”, seguindo o formulário convencional;
 - WhatsApp com mensagem específica e identificação de origem; nenhum dado é armazenado pelo site.
 
 Fonte: `src/routes/mentoria-social.tsx`, `src/components/site/SocialMentorshipForm.tsx` e `src/lib/contact.ts`.
@@ -69,6 +71,7 @@ Fonte: `GeneralContactPage` em `src/routes/contato.tsx`.
 - múltiplos interesses;
 - disponibilidade entre segunda e quinta, às 19h, 20h ou 21h;
 - escolha obrigatória de plano;
+- valores dos planos exibidos na escolha e na mensagem preparada para WhatsApp;
 - objetivo opcional;
 - aceite obrigatório dos documentos legais;
 - mensagens de validação específicas;

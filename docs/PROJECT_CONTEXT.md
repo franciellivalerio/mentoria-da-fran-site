@@ -97,7 +97,7 @@ O visitante preenche dados pessoais e profissionais, interesses, disponibilidade
 
 ### Interesse na Mentoria Social
 
-O visitante preenche o formulário de `/mentoria-social`; os botões dos planos pré-selecionam a opção correspondente. A mensagem para WhatsApp inclui a modalidade, o plano, a origem e a página. O site não armazena os dados nem confirma o envio. A URL de contato e a disponibilidade são compartilhadas com o formulário convencional em `src/lib/contact.ts`.
+O visitante preenche o formulário de `/mentoria-social`; os botões dos planos pré-selecionam a opção correspondente. A mensagem para WhatsApp apresenta Mentoria Social e o plano escolhido em linguagem natural, sem rodapé técnico. O site não armazena os dados nem confirma o envio. A URL de contato e a disponibilidade são compartilhadas com o formulário convencional em `src/lib/contact.ts`.
 
 ### Tema
 

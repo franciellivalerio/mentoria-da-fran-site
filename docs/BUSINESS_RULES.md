@@ -52,8 +52,8 @@ Este é o plano marcado como “Mais procurado”.
 - Mesma metodologia, personalização, qualidade dos materiais e suporte conforme a modalidade contratada.
 - Atendimento durante a semana, sujeito à disponibilidade real da agenda; não há limite fixo de vagas, comprovação de renda, seleção ou prazo máximo de permanência.
 - Aplicam-se as regras gerais de pagamento, cancelamento e reagendamento.
-- O formulário de `/mentoria-social` pede nome, e-mail, WhatsApp, momento profissional, interesses, dias e horários, plano e aceite legal. Área, LinkedIn, motivação e objetivo são opcionais. Não solicita dados financeiros sensíveis.
-- A mensagem de WhatsApp identifica `origin=mentoria_social`, `modality=social`, plano social e `sourcePage=/mentoria-social`.
+- O formulário de `/mentoria-social` pede nome, e-mail, LinkedIn (ou indicação “Não possuo LinkedIn”), momento profissional, interesses, dias e horários, plano e aceite legal. Área, motivação e objetivo são opcionais. O número de WhatsApp não é solicitado: o contato ocorre pelo aplicativo usado para abrir a mensagem. Não solicita dados financeiros sensíveis.
+- O formulário mantém campos internos de origem e modalidade. Na mensagem de WhatsApp, a origem é identificada de forma legível como Mentoria Social e pelo plano social escolhido, sem exibir códigos técnicos ou caminho da página.
 
 ## Agendamento e pagamento
 
@@ -143,7 +143,7 @@ Um valor de `plano` recebido pela URL só é aceito se coincidir exatamente com 
 ### Validação e mensagem
 
 - Campos ausentes geram aviso visual no formulário e toast.
-- A mensagem do WhatsApp é organizada em blocos com emojis para nome, e-mail, profissão, LinkedIn, interesses, disponibilidade, plano e objetivo.
+- A mensagem do WhatsApp é organizada em blocos com emojis para nome, e-mail, profissão, LinkedIn, interesses, disponibilidade, plano com valor e objetivo.
 - A mensagem inteira é codificada uma única vez com `encodeURIComponent`.
 - Mobile usa `wa.me`; desktop usa WhatsApp Web.
 - O usuário precisa revisar e enviar a mensagem; o site não faz envio automático.

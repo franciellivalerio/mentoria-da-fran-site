@@ -127,13 +127,11 @@ function Index() {
 
       {/* TRAJECTORY */}
       <section className="mx-auto max-w-6xl px-4 pb-12 pt-4 sm:px-6 md:pb-16 md:pt-6">
+        <h2 className="mb-7 font-display text-3xl font-semibold tracking-tight text-heading text-balance md:text-4xl">
+          Minha trajetória
+        </h2>
         <div className="surface overflow-hidden rounded-[1.75rem] px-7 py-9 sm:px-9 md:px-12 md:py-12">
-          <span className="eyebrow text-support">Trajetória construída na prática</span>
-          <h2 className="mt-4 font-display text-3xl font-semibold tracking-tight text-heading md:text-4xl">
-            Minha trajetória
-          </h2>
-
-          <div className="mt-8 grid items-stretch gap-8 lg:grid-cols-12 lg:gap-12">
+          <div className="grid items-stretch gap-8 lg:grid-cols-12 lg:gap-12">
             <div className="h-full lg:col-span-5">
               <CareerStrategyMapVisual />
             </div>
@@ -273,7 +271,7 @@ function Index() {
       {/* AREAS */}
       <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
         <div className="flex items-end justify-between">
-          <h2 className="font-display text-2xl font-semibold tracking-tight text-balance md:text-3xl">
+          <h2 className="font-display text-3xl font-semibold tracking-tight text-heading text-balance md:text-4xl">
             Como posso te ajudar
           </h2>
           <span className="hidden text-sm text-muted-foreground md:block">
@@ -295,13 +293,15 @@ function Index() {
 
       {/* PLANS PREVIEW */}
       <section className="mx-auto max-w-6xl px-4 pb-12 sm:px-6">
+        <h2 className="mb-7 font-display text-3xl font-semibold tracking-tight text-heading text-balance md:text-4xl">
+          Planos e valores
+        </h2>
         <div className="surface rounded-[1.75rem] px-7 py-9 sm:px-9 md:px-12 md:py-11">
           <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end">
             <div>
-              <span className="eyebrow text-support">Planos e valores</span>
-              <h2 className="mt-4 max-w-[28ch] font-display text-2xl font-semibold tracking-tight text-balance md:text-3xl">
+              <p className="max-w-[28ch] font-display text-xl font-semibold tracking-tight text-heading text-balance md:text-2xl">
                 Um formato de acompanhamento para cada momento da sua carreira.
-              </h2>
+              </p>
               <p className="reading-copy mt-3 max-w-[58ch] text-muted-foreground">
                 Você pode começar com uma sessão pontual ou escolher um acompanhamento mensal ou
                 trimestral para construir seus próximos passos com mais continuidade.
@@ -332,11 +332,13 @@ function Index() {
       </section>
 
       <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+        <h2 className="mb-7 font-display text-3xl font-semibold tracking-tight text-heading text-balance md:text-4xl">
+          Mentoria Social
+        </h2>
         <div className="glass-card rounded-[1.75rem] px-7 py-9 sm:px-9 md:px-12 md:py-11">
-          <span className="eyebrow text-primary">Mentoria Social</span>
-          <h2 className="mt-4 font-display text-2xl font-semibold md:text-3xl">
+          <p className="font-display text-xl font-semibold text-heading text-balance md:text-2xl">
             Sua carreira merece oportunidades.
-          </h2>
+          </p>
           <p className="reading-copy mt-3 max-w-[62ch] text-muted-foreground">
             Conheça a Mentoria Social, uma modalidade de acompanhamento profissional com condições
             mais acessíveis para quem deseja investir no próprio desenvolvimento.
@@ -352,9 +354,11 @@ function Index() {
 
       {/* HOW IT WORKS */}
       <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+        <h2 className="mb-7 font-display text-3xl font-semibold tracking-tight text-heading text-balance md:text-4xl">
+          Como funciona a mentoria
+        </h2>
         <div className="surface rounded-[1.75rem] px-7 py-9 sm:px-9 md:px-12 md:py-11">
-          <span className="eyebrow text-support">Como funciona a mentoria</span>
-          <p className="mt-4 max-w-[48ch] font-display text-2xl font-medium leading-snug tracking-tight text-balance md:text-3xl">
+          <p className="max-w-[48ch] font-display text-xl font-medium leading-snug tracking-tight text-heading text-balance md:text-2xl">
             Sessões de 30 a 60 minutos, ajustadas à necessidade de cada encontro.
           </p>
           <div className="mt-8 grid gap-8 md:grid-cols-3">
@@ -373,12 +377,14 @@ function Index() {
 
       {/* BENEFITS + CTA */}
       <section className="mx-auto max-w-6xl px-4 py-12 pb-20 sm:px-6">
+        <h2 className="mb-7 font-display text-3xl font-semibold tracking-tight text-heading text-balance md:text-4xl">
+          Benefícios do acompanhamento
+        </h2>
         <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
           <div className="lg:col-span-5">
-            <span className="eyebrow text-support">Benefícios do acompanhamento</span>
-            <h2 className="mt-4 font-display text-2xl font-semibold tracking-tight text-balance md:text-3xl">
+            <p className="font-display text-xl font-semibold tracking-tight text-heading text-balance md:text-2xl">
               Clareza, direção e alguém ao seu lado em cada etapa.
-            </h2>
+            </p>
             <Link
               to="/mentoria"
               className="secondary-button mt-6 inline-flex rounded-xl px-6 py-3 text-sm font-semibold transition-all hover:-translate-y-0.5"

@@ -63,6 +63,7 @@ export function SocialMentorshipForm({
   onPlanChange: (plan: SocialPlanId) => void;
 }) {
   const [error, setError] = useState<string | null>(null);
+  const [noLinkedin, setNoLinkedin] = useState(false);
 
   function warn(message: string) {
     setError(message);
@@ -71,7 +72,7 @@ export function SocialMentorshipForm({
 
   function onInvalid(event: InvalidEvent<HTMLFormElement>) {
     event.preventDefault();
-    warn("Preencha os campos obrigatórios e confira os formatos de e-mail, WhatsApp e LinkedIn.");
+    warn("Preencha os campos obrigatórios e confira os formatos de e-mail e LinkedIn.");
   }
 
   function onSubmit(event: FormEvent<HTMLFormElement>) {
@@ -80,7 +81,6 @@ export function SocialMentorshipForm({
     const data = new FormData(form);
     const name = String(data.get("name") ?? "").trim();
     const email = String(data.get("email") ?? "").trim();
-    const phone = String(data.get("whatsapp") ?? "").trim();
     const linkedin = String(data.get("linkedin") ?? "").trim();
     const moment = String(data.get("professionalMoment") ?? "").trim();
     const area = String(data.get("area") ?? "").trim();
@@ -91,8 +91,8 @@ export function SocialMentorshipForm({
     const times = selected(data, "availableTimes");
     const chosenPlan = SOCIAL_PLANS.find((item) => item.id === data.get("mentorshipPlan"));
 
-    if (!name || !email || !phone || !moment || !chosenPlan) {
-      warn("Preencha nome, e-mail, WhatsApp, momento profissional e plano de interesse.");
+    if (!name || !email || (!noLinkedin && !linkedin) || !moment || !chosenPlan) {
+      warn("Preencha nome, e-mail, LinkedIn, momento profissional e plano de interesse.");
       form.reportValidity();
       return;
     }
@@ -115,10 +115,9 @@ export function SocialMentorshipForm({
       "🤎 *Modalidade de interesse*\nMentoria Social",
       `👤 *Nome*\n${name}`,
       `📧 *E-mail*\n${email}`,
-      `📱 *WhatsApp*\n${phone}`,
       `💼 *Momento profissional*\n${moment}`,
       ...(area ? [`🎓 *Profissão ou área de interesse*\n${area}`] : []),
-      ...(linkedin ? [`🔗 *LinkedIn*\n${linkedin}`] : []),
+      `🔗 *LinkedIn*\n${noLinkedin ? "Não possuo" : linkedin}`,
       `🎯 *Principais interesses*\n${interests.join(", ")}`,
       ...(motivations.length
         ? [`🤎 *Motivação para a modalidade social*\n${motivations.join(", ")}`]
@@ -127,7 +126,6 @@ export function SocialMentorshipForm({
       `📋 *Plano de interesse*\n${chosenPlan.label}`,
       ...(goal ? [`🚀 *O que desejo alcançar com a mentoria*\n${goal}`] : []),
       "Fico no aguardo para combinarmos os próximos passos. 🤎",
-      `Origem: ${data.get("origin")} | Modalidade: ${data.get("modality")} | Plano: ${chosenPlan.id} | Página de origem: ${data.get("sourcePage")}`,
     ];
     setError(null);
     window.open(whatsappUrl(blocks.join("\n\n")), "_blank", "noopener,noreferrer");
@@ -193,33 +191,29 @@ export function SocialMentorshipForm({
                   className={inputClass}
                 />
               </div>
-              <div className="space-y-2">
-                <Label htmlFor="social-phone">
-                  WhatsApp <span className="text-primary">*</span>
-                </Label>
-                <Input
-                  id="social-phone"
-                  name="whatsapp"
-                  type="tel"
-                  required
-                  autoComplete="tel"
-                  placeholder="(21) 99999-9999"
-                  className={inputClass}
-                />
-              </div>
-              <div className="space-y-2">
+              <div className="space-y-2 sm:col-span-2 sm:max-w-xl">
                 <Label htmlFor="social-linkedin">
-                  LinkedIn{" "}
-                  <span className="text-sm font-normal text-muted-foreground">(opcional)</span>
+                  LinkedIn <span className="text-primary">*</span>
                 </Label>
                 <Input
                   id="social-linkedin"
                   name="linkedin"
                   type="url"
                   inputMode="url"
+                  required={!noLinkedin}
+                  disabled={noLinkedin}
                   placeholder="https://linkedin.com/in/seu-perfil"
-                  className={inputClass}
+                  className={`${inputClass} disabled:cursor-not-allowed disabled:bg-muted disabled:opacity-60`}
                 />
+                <label className="mt-2 inline-flex cursor-pointer items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-foreground">
+                  <input
+                    type="checkbox"
+                    checked={noLinkedin}
+                    onChange={(event) => setNoLinkedin(event.target.checked)}
+                    className="size-4 accent-primary"
+                  />
+                  Não possuo LinkedIn
+                </label>
               </div>
             </div>
           </fieldset>

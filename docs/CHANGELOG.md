@@ -4,6 +4,11 @@ Este histórico usa apenas datas e commits disponíveis no Git. Não há tags ou
 
 ## 27 de novembro de 2026 — Mentoria Social
 
+- títulos principais da home ampliados e posicionados acima dos cards para tornar a divisão entre seções mais clara;
+- remoção do rodapé técnico de origem, modalidade e plano da mensagem de WhatsApp da Mentoria Social;
+- campo LinkedIn obrigatório no formulário social, com opção “Não possuo LinkedIn”;
+- remoção do campo de número de WhatsApp do formulário social e da mensagem preparada;
+- valores dos planos convencionais exibidos no formulário e na mensagem preparada para WhatsApp;
 - nova página `/mentoria-social` com planos sociais, jornada, FAQ e formulário próprio;
 - mensagem de WhatsApp identifica modalidade, plano e origem; disponibilidade e destino compartilhados com o formulário convencional;
 - novos acessos pela home, navegação, página de planos e rodapé;

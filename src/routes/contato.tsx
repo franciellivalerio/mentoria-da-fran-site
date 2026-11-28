@@ -30,14 +30,17 @@ const INTERESTS = [
 const MENTORSHIP_PLANS = [
   {
     name: "Sessão avulsa",
+    price: "R$ 99,90",
     description: "Para uma necessidade pontual.",
   },
   {
     name: "Acompanhamento mensal",
+    price: "R$ 249,90",
     description: "Para evoluir com constância.",
   },
   {
     name: "Programa trimestral",
+    price: "R$ 690,90",
     description: "Para avançar com estratégia e continuidade.",
   },
 ] as const;
@@ -270,6 +273,7 @@ function MentorshipContactPage({ initialPlan }: { initialPlan?: MentorshipPlanNa
     const availableDays = data.getAll("availableDays").map(String);
     const availableTimes = data.getAll("availableTimes").map(String);
     const selectedPlan = String(data.get("mentorshipPlan") ?? "").trim();
+    const chosenPlan = MENTORSHIP_PLANS.find(({ name }) => name === selectedPlan);
     const acceptedTerms = data.get("legalAcceptance") === "on";
 
     if (!name || !email || (!noProfession && !profession) || (!noLinkedin && !linkedin)) {
@@ -288,7 +292,7 @@ function MentorshipContactPage({ initialPlan }: { initialPlan?: MentorshipPlanNa
       return;
     }
 
-    if (!selectedPlan) {
+    if (!chosenPlan) {
       showRequiredWarning("Selecione o plano de maior interesse antes de continuar.");
       return;
     }
@@ -309,7 +313,7 @@ function MentorshipContactPage({ initialPlan }: { initialPlan?: MentorshipPlanNa
       `${MESSAGE_MARKER.linkedin} *LinkedIn*\n${noLinkedin ? "Não possuo" : linkedin}`,
       `${MESSAGE_MARKER.interest} *Principais interesses*\n${interests.map((interest) => `${INTEREST_EMOJI[interest as (typeof INTERESTS)[number]]} ${interest}`).join("\n")}`,
       `*Disponibilidade*\n${MESSAGE_MARKER.availableDays} Dias: ${availableDays.join(", ")}\n${MESSAGE_MARKER.availableTimes} Horários: ${availableTimes.join(", ")}`,
-      `${MESSAGE_MARKER.plan} *Plano de interesse*\n${selectedPlan}`,
+      `${MESSAGE_MARKER.plan} *Plano de interesse*\n${chosenPlan.name} | ${chosenPlan.price}`,
       `${MESSAGE_MARKER.goal} *O que desejo alcançar com a mentoria*\n${goal || "Não informado"}`,
       `Fico no aguardo para combinarmos os próximos passos. ${MESSAGE_MARKER.farewell}`,
     ].join("\n\n");
@@ -509,7 +513,9 @@ function MentorshipContactPage({ initialPlan }: { initialPlan?: MentorshipPlanNa
                       className="mt-1 size-4 shrink-0 accent-primary"
                     />
                     <span>
-                      <span className="block font-semibold text-foreground">{plan.name}</span>
+                      <span className="block font-semibold text-foreground">
+                        {plan.name} <span className="text-primary">| {plan.price}</span>
+                      </span>
                       <span className="mt-1 block leading-relaxed text-muted-foreground">
                         {plan.description}
                       </span>

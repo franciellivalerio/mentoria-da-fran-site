@@ -8,7 +8,7 @@ Não existe um roadmap funcional aprovado além do que já está implementado. O
 
 ### 1. Evitar divergência entre planos duplicados
 
-Os nomes e descrições dos planos aparecem em:
+Os nomes e descrições dos planos aparecem em vários locais; os valores agora também aparecem nas páginas de planos e no formulário convencional:
 
 - `src/routes/planos.tsx`;
 - `src/routes/contato.tsx`;
