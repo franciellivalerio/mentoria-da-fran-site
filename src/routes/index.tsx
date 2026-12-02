@@ -92,7 +92,7 @@ function Index() {
       <section className="hero-glow mx-auto max-w-6xl px-4 pb-8 pt-12 sm:px-6 md:pb-10 md:pt-16">
         <div className="relative grid gap-10 lg:gap-12">
           <div className="max-w-4xl">
-            <span className="eyebrow inline-flex items-center gap-2 rounded-lg bg-card/60 px-3 py-1.5 font-medium text-primary ring-1 ring-border backdrop-blur-md">
+            <span className="eyebrow inline-flex items-center gap-2 rounded-lg bg-card/60 px-3 py-1.5 font-medium text-primary ring-1 ring-border md:backdrop-blur-md">
               Mentoria de carreira • 1:1
             </span>
             <h1 className="mt-6 max-w-[20ch] font-display text-4xl font-bold leading-[1.04] tracking-[-0.025em] text-balance sm:text-5xl lg:text-[3.4rem]">

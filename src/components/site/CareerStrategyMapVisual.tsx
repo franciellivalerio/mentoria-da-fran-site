@@ -107,7 +107,7 @@ export function CareerStrategyMapVisual() {
               className="relative z-10 flex items-center"
             >
               <span
-                className={`absolute left-[7%] z-20 grid size-10 -translate-x-1/2 place-items-center rounded-full border border-cream/45 bg-coffee/90 text-cream shadow-[0_8px_20px_-14px_rgba(48,41,37,0.7)] backdrop-blur-sm ${
+                className={`absolute left-[7%] z-20 grid size-10 -translate-x-1/2 place-items-center rounded-full border border-cream/45 bg-coffee/90 text-cream shadow-[0_8px_20px_-14px_rgba(48,41,37,0.7)] md:backdrop-blur-sm ${
                   isMiddleMilestone ? "sm:left-[95%]" : "sm:left-[5%]"
                 }`}
               >
@@ -115,7 +115,7 @@ export function CareerStrategyMapVisual() {
               </span>
 
               <div
-                className={`flex min-h-[4.5rem] min-w-0 w-[78%] items-center rounded-xl border border-white/35 bg-cream/88 px-4 py-2.5 text-espresso shadow-[0_12px_30px_-24px_rgba(48,41,37,0.42)] backdrop-blur-md sm:w-[76%] ${
+                className={`flex min-h-[4.5rem] min-w-0 w-[78%] items-center rounded-xl border border-white/35 bg-cream/88 px-4 py-2.5 text-espresso shadow-[0_12px_30px_-24px_rgba(48,41,37,0.42)] md:backdrop-blur-md sm:w-[76%] ${
                   isMiddleMilestone ? "ml-[18%] sm:ml-0 sm:mr-[14%]" : "ml-[18%] sm:ml-[14%]"
                 }`}
               >

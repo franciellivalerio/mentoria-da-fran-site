@@ -118,7 +118,7 @@ Fontes: `src/routes/__root.tsx`, metadados das rotas e `public`.
 
 ### Entrega e qualidade
 
-- configuração de SSR na Netlify;
+- prerender das sete rotas de conteúdo e SSR para contato na Netlify;
 - scripts de lint, typecheck, build, preview e deploy;
 - TypeScript estrito;
 - proteção CSRF preparada para server functions;
@@ -135,10 +135,6 @@ O site prepara Gmail e WhatsApp, mas não envia mensagens, não confirma entrega
 ### Observabilidade
 
 Há captura de erros e hooks opcionais para o preview Lovable, mas não existe monitoramento de produção dedicado.
-
-### Infraestrutura de dados remotos
-
-`QueryClient` está configurado, mas não existem queries ou mutations. É infraestrutura não utilizada, não uma funcionalidade de negócio.
 
 ### Operação descrita nos documentos legais
 

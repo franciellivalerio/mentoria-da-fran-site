@@ -10,6 +10,7 @@ Nenhuma integração usa token ou credencial de servidor no estado atual. Destin
 - Adaptador: `@netlify/vite-plugin-tanstack-start` em `vite.config.ts`.
 - Build: `bun run build`.
 - Diretório publicado: `dist/client`.
+- As sete rotas de conteúdo são geradas como HTML estático no build e servidas antes da função SSR; `/contato` continua dinâmica.
 - Configuração: `netlify.toml`.
 - Scripts manuais disponíveis: `deploy` e `deploy:preview` em `package.json`.
 - O histórico do projeto registra deploy contínuo a partir do Git; a branch operacional atual é `develop`.
@@ -41,8 +42,8 @@ O alvo Cloudflare anterior foi substituído. `vite.config.ts` desabilita explici
 
 **Estado:** implementada.
 
-- Cormorant Garamond, Lora e Prata são carregadas de `fonts.googleapis.com` em `src/routes/__root.tsx`.
-- A assinatura MonteCarlo é hospedada localmente em `public/fonts/MonteCarlo-Regular.ttf` e declarada em `src/styles.css`.
+- Cormorant Garamond, Lora e Prata são carregadas de `fonts.googleapis.com` em `src/routes/__root.tsx` com `font-display: swap`. A folha de fontes usa `media="print"` até terminar o download, evitando bloquear a primeira pintura; um script curto a ativa para a tela no evento `load`.
+- A assinatura MonteCarlo é hospedada localmente em `public/fonts/MonteCarlo-Fran.ttf`, reduzida aos caracteres de “Fran”, e declarada em `src/styles.css` com `font-display: swap`.
 - Há `preconnect` para Google Fonts e `fonts.gstatic.com`.
 
 ## Open Graph e X/Twitter Cards

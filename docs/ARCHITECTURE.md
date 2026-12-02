@@ -2,14 +2,14 @@
 
 ## Visão geral
 
-O projeto é uma aplicação web pública renderizada com TanStack Start. O navegador recebe HTML renderizado no servidor, hidrata a aplicação React e executa interações exclusivamente no cliente. Não existe API de negócio, banco, autenticação ou camada administrativa neste repositório.
+O projeto é uma aplicação web pública renderizada com TanStack Start. Sete rotas de conteúdo recebem HTML gerado no build e servido pela CDN; `/contato` continua com renderização no servidor porque os parâmetros da URL selecionam formulários diferentes. O navegador hidrata a aplicação React e executa interações exclusivamente no cliente. Não existe API de negócio, banco, autenticação ou camada administrativa neste repositório.
 
 Fluxo simplificado:
 
 ```text
 Visitante
   -> Netlify CDN/runtime
-  -> servidor TanStack Start (`src/server.ts`)
+  -> HTML estático para conteúdo ou servidor TanStack Start para `/contato` (`src/server.ts`)
   -> árvore de rotas gerada (`src/routeTree.gen.ts`)
   -> página React (`src/routes/*`)
   -> interações locais
@@ -24,7 +24,6 @@ Visitante
 | React 19 | Composição e interação da interface. |
 | TanStack Start | SSR, entrada de servidor e middleware. |
 | TanStack Router | Rotas tipadas baseadas em arquivos, metadados e query parameters. |
-| TanStack Query | `QueryClient` é fornecido no contexto, mas não há consultas remotas no estado atual. |
 | TypeScript | Configuração estrita em `tsconfig.json`. |
 | Vite | Desenvolvimento e build. |
 | Tailwind CSS 4 | Layout e estilos utilitários. |
@@ -38,7 +37,7 @@ Visitante
 public/
   favicon.svg|ico             favicon de marca e fallback
   apple-touch-icon.png        ícone para atalhos em dispositivos Apple
-  fonts/MonteCarlo-Regular.ttf fonte local da assinatura
+  fonts/MonteCarlo-Fran.ttf    fonte local reduzida da assinatura
   og-image.png|svg            card social
   robots.txt                  regras para crawlers
 
@@ -47,7 +46,7 @@ src/
   components/ui/              primitivas pequenas de interface
   lib/                        utilitários e tratamento de erros
   routes/                     rotas públicas baseadas em arquivos
-  router.tsx                  criação do router e QueryClient
+  router.tsx                  criação do router
   routeTree.gen.ts            árvore gerada; não editar manualmente
   server.ts                   wrapper do servidor SSR
   start.ts                    middlewares do TanStack Start
@@ -59,7 +58,8 @@ Arquivos de configuração relevantes: `vite.config.ts`, `netlify.toml`, `tsconf
 ## Roteamento e composição
 
 - Cada página fica em `src/routes` e declara seus metadados com `head`.
-- `src/routes/__root.tsx` fornece HTML raiz, CSS, fontes, metadados sociais globais, página 404, error boundary, `QueryClientProvider` e `Toaster`.
+- `src/routes/__root.tsx` fornece HTML raiz, CSS, fontes, metadados sociais globais, página 404 e error boundary.
+- O `Toaster` é carregado apenas nas rotas de contato e Mentoria Social, que usam notificações.
 - `src/components/site/SiteLayout.tsx` fornece header, navegação responsiva, alternância de tema, footer, `PageIntro` e `CtaBand`.
 - `src/components/site/SocialMentorshipForm.tsx` contém o formulário específico da Mentoria Social; `src/lib/contact.ts` compartilha a disponibilidade e o deep link de WhatsApp com o formulário convencional.
 - `src/components/site/LegalDocument.tsx` padroniza documentos legais e sua navegação interna.
@@ -76,7 +76,7 @@ O estado é local e efêmero:
 - `localStorage` guarda apenas `mentoria-theme`;
 - não há store global de negócio nem cache de API em uso.
 
-O `QueryClient` existe por preparação estrutural do template, mas não possui queries no código atual (`src/router.tsx` e `src/routes/__root.tsx`).
+O cliente de TanStack Query, sem consultas no site, foi removido do contexto global para reduzir o JavaScript inicial.
 
 ## Backend e runtime
 
@@ -107,8 +107,10 @@ Não há autenticação porque não existe área privada neste projeto.
 - paleta da marca e tokens semânticos;
 - modo claro e escuro;
 - tipografia;
+- folha de fontes Google carregada sem bloquear a primeira pintura, com texto alternativo durante o download; a MonteCarlo local contém somente os caracteres usados na assinatura;
 - sombras e raios;
 - utilitários `surface`, `nav-glass`, `glass-card`, `primary-button`, `secondary-button`, `hero-glow`, `reading-copy` e `eyebrow`;
+- no celular, os cards mantêm gradientes e bordas sem `backdrop-filter`, reduzindo repinturas durante a rolagem;
 - prevenção global de overflow horizontal.
 
 A navegação sticky evita `backdrop-filter` por decisão explícita: o comentário no arquivo registra que Chromium produzia uma linha/artefato de composição abaixo do header.
@@ -116,9 +118,10 @@ A navegação sticky evita `backdrop-filter` por decisão explícita: o comentá
 ## Build e deploy
 
 - `vite.config.ts` usa `@lovable.dev/vite-tanstack-config` e o adaptador oficial `@netlify/vite-plugin-tanstack-start`;
+- o prerender gera HTML para `/`, `/faq`, `/mentoria`, `/mentoria-social`, `/planos`, `/privacidade` e `/regras-e-condicoes`; `/contato` permanece dinâmico por causa de `assunto` e `plano`;
 - o alvo Nitro/Cloudflare padrão do wrapper está desabilitado para evitar adaptadores duplicados;
 - `netlify.toml` executa `bun run build` e publica `dist/client`;
-- o bundle SSR é preparado pelo plugin da Netlify;
+- o bundle SSR é preparado pelo plugin da Netlify para `/contato` e como fallback; a rota de função usa `prefer_static: true` para priorizar os arquivos prerenderizados;
 - o fluxo operacional registrado no histórico usa a branch `develop` e deploy contínuo da Netlify.
 
 ## SEO e compartilhamento

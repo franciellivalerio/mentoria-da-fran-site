@@ -54,7 +54,6 @@ Os hooks Lovable funcionam apenas quando injetados pelo preview. Não existe ser
 - Não há fallback de envio se Gmail ou WhatsApp estiverem indisponíveis.
 - Google Fonts depende de rede externa; apenas MonteCarlo é local.
 - Cache de previews sociais é controlado pelas plataformas externas.
-- `QueryClient` existe sem uso atual.
 
 ## Itens explicitamente fora do escopo
 

@@ -65,7 +65,7 @@ export function TransformationMapVisual() {
             return (
               <Fragment key={stage.title}>
                 <article
-                  className={`grid min-w-0 grid-cols-[2.5rem_minmax(0,1fr)] items-start gap-3.5 rounded-2xl p-4 ring-1 backdrop-blur-md min-[1100px]:h-full min-[1100px]:grid-cols-1 min-[1100px]:content-start min-[1100px]:gap-3 ${stage.className}`}
+                  className={`grid min-w-0 grid-cols-[2.5rem_minmax(0,1fr)] items-start gap-3.5 rounded-2xl p-4 ring-1 md:backdrop-blur-md min-[1100px]:h-full min-[1100px]:grid-cols-1 min-[1100px]:content-start min-[1100px]:gap-3 ${stage.className}`}
                 >
                   <span className="grid size-10 place-items-center rounded-xl bg-accent text-primary ring-1 ring-border">
                     <Icon className="size-4" strokeWidth={1.8} aria-hidden="true" />

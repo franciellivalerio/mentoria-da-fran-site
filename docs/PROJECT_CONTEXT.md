@@ -1,6 +1,6 @@
 # Contexto do projeto
 
-> Revisão do estado atual: 27 de novembro de 2026.
+> Revisão do estado atual: 2 de dezembro de 2026.
 
 ## Fonte de verdade
 
@@ -52,7 +52,7 @@ Essa separação é uma decisão explícita registrada em `AGENTS.md` e `README.
 - Lucide React para ícones;
 - Sonner para notificações;
 - Bun como gerenciador e executor;
-- Netlify como hospedagem e runtime SSR.
+- Netlify como hospedagem, CDN para sete rotas prerenderizadas e runtime SSR para `/contato`.
 
 Versões e dependências exatas estão em `package.json` e `bun.lock`.
 
@@ -80,7 +80,7 @@ O design system é chamado no código de **Earth Editorial Glass**. Os tokens fi
 - títulos: Prata;
 - corpo: Cormorant Garamond;
 - navegação, botões e labels: Lora;
-- assinatura “Fran” e símbolo “F”: MonteCarlo;
+- assinatura “Fran” e símbolo “F”: MonteCarlo local reduzida aos caracteres usados;
 - paleta base: café `#51443d`, areia `#d8cbba`, oliva `#7d8064`, creme `#f4efe6`, terracota `#b97863` e espresso `#302925`;
 - modos claro e escuro;
 - superfícies com glassmorphism discreto, bordas arredondadas e sombras contidas.
@@ -113,7 +113,7 @@ bun run typecheck
 bun run build
 ```
 
-Antes de publicar, verificar as páginas principais em desktop e mobile e confirmar os destinos dos fluxos de Gmail e WhatsApp. A configuração de build da Netlify está em `netlify.toml`.
+Antes de publicar, verificar as páginas principais em desktop e mobile e confirmar os destinos dos fluxos de Gmail e WhatsApp. A configuração de build da Netlify está em `netlify.toml`; o prerender das páginas de conteúdo está em `vite.config.ts`.
 
 ## Documentos relacionados
 

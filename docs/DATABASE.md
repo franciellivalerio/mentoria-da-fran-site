@@ -58,7 +58,7 @@ Implementação: `src/components/site/SiteLayout.tsx` e script inicial em `src/r
 
 ## Query cache
 
-`src/router.tsx` instancia `QueryClient` e `src/routes/__root.tsx` fornece `QueryClientProvider`, mas não há query, mutation ou dado de servidor em uso. Não existe persistência do cache.
+Não há cliente de consultas nem cache de dados remotos. A configuração sem uso do TanStack Query foi removida em dezembro de 2026.
 
 ## Divergência entre política operacional e implementação
 

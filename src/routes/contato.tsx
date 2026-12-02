@@ -6,6 +6,7 @@ import { PageIntro, SiteLayout } from "@/components/site/SiteLayout";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
+import { Toaster } from "@/components/ui/sonner";
 import { AVAILABLE_DAYS, AVAILABLE_TIMES, whatsappUrl } from "@/lib/contact";
 
 const TITLE = "Contato — Mentoria da Fran";
@@ -106,10 +107,15 @@ export const Route = createFileRoute("/contato")({
 function ContatoPage() {
   const { assunto, plano } = Route.useSearch();
 
-  return assunto === "mentoria" ? (
-    <MentorshipContactPage initialPlan={plano} />
-  ) : (
-    <GeneralContactPage />
+  return (
+    <>
+      {assunto === "mentoria" ? (
+        <MentorshipContactPage initialPlan={plano} />
+      ) : (
+        <GeneralContactPage />
+      )}
+      <Toaster />
+    </>
   );
 }
 

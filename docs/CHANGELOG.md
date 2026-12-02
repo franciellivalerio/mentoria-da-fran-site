@@ -2,6 +2,16 @@
 
 Este histórico usa apenas datas e commits disponíveis no Git. Não há tags ou versões semânticas; por isso as mudanças são agrupadas por data, sem números de versão inventados.
 
+## 2 de dezembro de 2026 — desempenho de carregamento
+
+- fontes do Google e assinatura local passam a mostrar texto alternativo imediatamente durante o download;
+- a folha de fontes Google deixa de bloquear a primeira pintura;
+- fonte MonteCarlo do site reduzida de 393.456 para 8.636 bytes, mantendo somente os caracteres usados em “Fran”;
+- removido o cliente TanStack Query sem consultas no site;
+- notificações Sonner carregadas somente nas rotas com formulários.
+- efeitos de desfoque dos cards desativados no celular para reduzir o custo de pintura durante a rolagem.
+- sete rotas públicas de conteúdo passaram a ser geradas como HTML estático para a CDN; `/contato` continua em SSR por depender dos parâmetros da URL.
+
 ## 27 de novembro de 2026 — Mentoria Social
 
 - remoção do campo de profissão ou área de interesse da Mentoria Social e alinhamento dos campos LinkedIn e momento profissional;

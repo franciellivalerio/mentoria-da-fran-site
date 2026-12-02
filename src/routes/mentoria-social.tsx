@@ -3,6 +3,7 @@ import { ArrowDown, ArrowRight, Check, HeartHandshake } from "lucide-react";
 import { useState } from "react";
 import { SocialMentorshipForm, type SocialPlanId } from "@/components/site/SocialMentorshipForm";
 import { SiteLayout } from "@/components/site/SiteLayout";
+import { Toaster } from "@/components/ui/sonner";
 import {
   Accordion,
   AccordionContent,
@@ -369,6 +370,7 @@ function SocialMentorshipPage() {
           ))}
         </Accordion>
       </section>
+      <Toaster />
     </SiteLayout>
   );
 }

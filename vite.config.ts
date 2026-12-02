@@ -16,5 +16,13 @@ export default defineConfig({
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
     // nitro/vite builds from this
     server: { entry: "server" },
+    // Public content is static. Keep contact on SSR because its search params
+    // select between two different forms and cannot share one HTML snapshot.
+    prerender: {
+      enabled: true,
+      crawlLinks: true,
+      failOnError: true,
+      filter: ({ path }: { path: string }) => !path.startsWith("/contato"),
+    },
   },
 });
