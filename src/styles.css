@@ -390,6 +390,15 @@
   letter-spacing: 0.16em;
 }
 
+@keyframes navigation-progress {
+  from {
+    transform: translateX(-110%);
+  }
+  to {
+    transform: translateX(270%);
+  }
+}
+
 /* Blurring every card is expensive during mobile scrolling. The existing
  * gradients and borders preserve the surface treatment without that repaint. */
 @media (max-width: 767px) {

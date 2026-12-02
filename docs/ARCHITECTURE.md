@@ -59,6 +59,7 @@ Arquivos de configuração relevantes: `vite.config.ts`, `netlify.toml`, `tsconf
 
 - Cada página fica em `src/routes` e declara seus metadados com `head`.
 - `src/routes/__root.tsx` fornece HTML raiz, CSS, fontes, metadados sociais globais, página 404 e error boundary.
+- `NavigationFeedback.tsx` observa o carregamento do roteador e mostra livro, barra animada e texto em navegações que passam de 120 ms; a animação respeita redução de movimento.
 - O `Toaster` é carregado apenas nas rotas de contato e Mentoria Social, que usam notificações.
 - `src/components/site/SiteLayout.tsx` fornece header, navegação responsiva, alternância de tema, footer, `PageIntro` e `CtaBand`.
 - `src/components/site/SocialMentorshipForm.tsx` contém o formulário específico da Mentoria Social; `src/lib/contact.ts` compartilha a disponibilidade e o deep link de WhatsApp com o formulário convencional.
@@ -74,6 +75,7 @@ O estado é local e efêmero:
 - parâmetros `assunto` e `plano` definem o fluxo e a pré-seleção em `/contato`;
 - o plano social selecionado em `/mentoria-social` é estado local; dados do formulário são lidos no envio para compor a mensagem de WhatsApp;
 - `localStorage` guarda apenas `mentoria-theme`;
+- links usam pré-carregamento por intenção (hover ou início do toque), sem baixar todas as páginas no carregamento inicial;
 - não há store global de negócio nem cache de API em uso.
 
 O cliente de TanStack Query, sem consultas no site, foi removido do contexto global para reduzir o JavaScript inicial.

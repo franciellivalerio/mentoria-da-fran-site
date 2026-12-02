@@ -5,6 +5,7 @@
 ### Estrutura pública
 
 - navegação responsiva com menu mobile;
+- pré-carregamento dos links por intenção e aviso com livro e barra animada nas transições mais lentas;
 - header sticky e footer com links institucionais e legais;
 - páginas públicas para home, mentoria, planos, FAQ, contato, privacidade e regras;
 - página de Mentoria Social com propósito, público, desenvolvimento, dois planos, jornada, formulário e FAQ;

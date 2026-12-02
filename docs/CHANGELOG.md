@@ -2,6 +2,11 @@
 
 Este histórico usa apenas datas e commits disponíveis no Git. Não há tags ou versões semânticas; por isso as mudanças são agrupadas por data, sem números de versão inventados.
 
+## 2 de dezembro de 2026 — transições entre páginas
+
+- links passam a antecipar o carregamento da próxima rota ao hover ou início do toque;
+- navegações que demoram mais de 120 ms mostram um aviso acessível de “Abrindo página...” com livro e barra animada.
+
 ## 2 de dezembro de 2026 — desempenho de carregamento
 
 - fontes do Google e assinatura local passam a mostrar texto alternativo imediatamente durante o download;

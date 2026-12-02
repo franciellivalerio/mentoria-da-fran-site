@@ -9,6 +9,7 @@ import {
 import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
+import { NavigationFeedback } from "@/components/site/NavigationFeedback";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 
 function NotFoundComponent() {
@@ -169,5 +170,10 @@ function RootShell({ children }: { children: ReactNode }) {
 
 function RootComponent() {
   // Nested routes render here.
-  return <Outlet />;
+  return (
+    <>
+      <NavigationFeedback />
+      <Outlet />
+    </>
+  );
 }
