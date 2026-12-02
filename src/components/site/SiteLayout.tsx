@@ -17,7 +17,6 @@ const LEGAL_NAV = [
 
 export function SiteLayout({ children }: { children: ReactNode }) {
   const [open, setOpen] = useState(false);
-  const [isDark, setIsDark] = useState(false);
 
   useEffect(() => {
     const root = document.documentElement;
@@ -27,7 +26,6 @@ export function SiteLayout({ children }: { children: ReactNode }) {
       const shouldUseDark = savedTheme ? savedTheme === "dark" : mediaQuery.matches;
       root.classList.toggle("dark", shouldUseDark);
       root.style.colorScheme = shouldUseDark ? "dark" : "light";
-      setIsDark(shouldUseDark);
     };
 
     syncTheme();
@@ -36,12 +34,11 @@ export function SiteLayout({ children }: { children: ReactNode }) {
   }, []);
 
   const toggleTheme = () => {
-    const nextTheme = isDark ? "light" : "dark";
+    const nextTheme = document.documentElement.classList.contains("dark") ? "light" : "dark";
     const shouldUseDark = nextTheme === "dark";
     document.documentElement.classList.toggle("dark", shouldUseDark);
     document.documentElement.style.colorScheme = nextTheme;
     window.localStorage.setItem("mentoria-theme", nextTheme);
-    setIsDark(shouldUseDark);
   };
 
   return (
@@ -87,10 +84,12 @@ export function SiteLayout({ children }: { children: ReactNode }) {
               type="button"
               onClick={toggleTheme}
               className="grid size-9 place-items-center rounded-xl text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
-              aria-label={isDark ? "Ativar modo claro" : "Ativar modo escuro"}
-              title={isDark ? "Ativar modo claro" : "Ativar modo escuro"}
+              title="Alternar tema"
             >
-              {isDark ? <Sun className="size-4" /> : <Moon className="size-4" />}
+              <Sun aria-hidden="true" className="hidden size-4 dark:block" />
+              <Moon aria-hidden="true" className="size-4 dark:hidden" />
+              <span className="sr-only dark:hidden">Ativar modo escuro</span>
+              <span className="sr-only hidden dark:inline">Ativar modo claro</span>
             </button>
             <Link
               to="/contato"

@@ -115,6 +115,8 @@ Não há autenticação porque não existe área privada neste projeto.
 - no celular, os cards mantêm gradientes e bordas sem `backdrop-filter`, reduzindo repinturas durante a rolagem;
 - prevenção global de overflow horizontal.
 
+O script inicial em `src/routes/__root.tsx` aplica a preferência de tema antes do conteúdo. O ícone do alternador é escolhido por CSS a partir da classe `.dark`, evitando uma troca de ícone durante a hidratação e em cada navegação.
+
 A navegação sticky evita `backdrop-filter` por decisão explícita: o comentário no arquivo registra que Chromium produzia uma linha/artefato de composição abaixo do header.
 
 ## Build e deploy

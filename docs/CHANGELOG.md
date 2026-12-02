@@ -2,6 +2,11 @@
 
 Este histórico usa apenas datas e commits disponíveis no Git. Não há tags ou versões semânticas; por isso as mudanças são agrupadas por data, sem números de versão inventados.
 
+## 2 de dezembro de 2026 — estabilidade visual do tema
+
+- o botão claro/escuro deixa de renderizar inicialmente o ícone errado durante a hidratação;
+- metadado `color-scheme` informa ao navegador que ambos os temas são suportados.
+
 ## 2 de dezembro de 2026 — transições entre páginas
 
 - links passam a antecipar o carregamento da próxima rota ao hover ou início do toque;
