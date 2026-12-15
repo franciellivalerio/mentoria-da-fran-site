@@ -32,8 +32,9 @@ Fonte: `src/routes/index.tsx`, `CareerStrategyMapVisual.tsx` e `TransformationMa
 ### Página da mentoria
 
 - diagnóstico, plano de ação e acompanhamento;
-- duração, formato online, atividades entre sessões e público indicado;
-- CTA para início da mentoria.
+- apresentação das modalidades convencional e social, com duração, planos, valores resumidos e links para os detalhes de cada uma;
+- formato online, atividades entre sessões e público indicado;
+- CTAs para interesse na mentoria convencional e para conhecer a Mentoria Social.
 
 Fonte: `src/routes/mentoria.tsx`.
 

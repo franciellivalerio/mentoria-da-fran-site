@@ -17,7 +17,7 @@ Mudanças relevantes de arquitetura, regras de negócio, integrações, persist�
 
 O projeto apresenta a mentoria profissional de Fran, explica metodologia, formatos e valores, responde dúvidas, demonstra credenciais e direciona visitantes para contato ou início da mentoria.
 
-O público descrito no próprio site inclui profissionais em busca de:
+O público da mentoria abrange diferentes momentos e objetivos profissionais. Alguns exemplos apresentados no site são pessoas em busca de:
 
 - primeiro emprego ou primeira oportunidade na área;
 - recolocação;
@@ -61,7 +61,7 @@ Versões e dependências exatas estão em `package.json` e `bun.lock`.
 | Rota | Responsabilidade |
 | --- | --- |
 | `/` | Home, proposta de valor, trajetória, credenciais, áreas de atuação, resumo de planos e benefícios. |
-| `/mentoria` | Metodologia, fases e formato prático da mentoria. |
+| `/mentoria` | Metodologia compartilhada, formatos convencional e social, valores resumidos e caminhos para cada modalidade. |
 | `/planos` | Planos, valores, benefícios e acesso ao formulário com plano pré-selecionado. |
 | `/mentoria-social` | Modalidade social, valores, FAQ e formulário próprio com plano pré-selecionável. |
 | `/faq` | Perguntas frequentes. |

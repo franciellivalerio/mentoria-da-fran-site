@@ -2,6 +2,12 @@
 
 Este histórico usa apenas datas e commits disponíveis no Git. Não há tags ou versões semânticas; por isso as mudanças são agrupadas por data, sem números de versão inventados.
 
+## 15 de dezembro de 2026 — modalidades na página da mentoria
+
+- a página `/mentoria` passa a apresentar tanto a mentoria convencional quanto a Mentoria Social, com formatos, valores resumidos e caminhos próprios para os detalhes;
+- o texto de duração e de acompanhamento distingue a sessão avulsa dos planos contínuos.
+- a descrição de público na página da mentoria passa a abranger diferentes etapas e objetivos profissionais, sem restringir a modalidade a alguns cenários de carreira.
+
 ## 15 de dezembro de 2026 — perfil profissional da Fran
 
 - link público para o LinkedIn da Fran na trajetória da home, na página de contato geral e no rodapé de todas as páginas.
