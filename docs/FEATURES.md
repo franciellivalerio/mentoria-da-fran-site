@@ -104,6 +104,7 @@ Fontes: `src/routes/faq.tsx`, `src/routes/regras-e-condicoes.tsx`, `src/routes/p
 - script inicial para reduzir flash de tema;
 - ícone do alternador de tema sincronizado por CSS desde a primeira pintura;
 - tipografia editorial da marca;
+- títulos principais de seção e de planos com escala própria; rótulos pequenos permanecem como apoio à leitura;
 - glassmorphism discreto;
 - layout responsivo e prevenção de scroll horizontal;
 - labels, fieldsets, legends e estados de foco;

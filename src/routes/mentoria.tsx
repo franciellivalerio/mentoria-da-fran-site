@@ -63,11 +63,13 @@ function MentoriaPage() {
       />
 
       <section className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
-        <div className="grid gap-4 md:grid-cols-3">
+        <span className="eyebrow text-primary">O método</span>
+        <h2 className="section-title mt-4">Como funciona a mentoria</h2>
+        <div className="mt-8 grid gap-4 md:grid-cols-3">
           {PHASES.map((p) => (
             <div key={p.n} className="glass-card rounded-2xl p-7">
               <span className="font-display text-3xl font-semibold text-terracotta">{p.n}</span>
-              <h2 className="mt-4 font-display text-xl font-semibold">{p.title}</h2>
+              <h3 className="card-title mt-4">{p.title}</h3>
               <p className="reading-copy mt-3 text-muted-foreground text-pretty">
                 {p.text}
               </p>
@@ -78,7 +80,7 @@ function MentoriaPage() {
 
       <section className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
         <span className="eyebrow text-primary">Modalidades</span>
-        <h2 className="mt-4 font-display text-3xl font-semibold tracking-tight text-heading text-balance md:text-4xl">
+        <h2 className="section-title mt-4">
           Duas formas de construir seus próximos passos.
         </h2>
         <p className="reading-copy mt-4 max-w-3xl text-muted-foreground">
@@ -89,7 +91,7 @@ function MentoriaPage() {
         <div className="mt-8 grid gap-5 lg:grid-cols-2">
           <article className="surface flex h-full flex-col rounded-[1.75rem] p-7 sm:p-9">
             <span className="eyebrow text-support">Mentoria convencional</span>
-            <h3 className="mt-4 font-display text-2xl font-semibold text-heading">
+            <h3 className="card-title mt-4">
               Orientação para cada etapa da carreira
             </h3>
             <p className="reading-copy mt-3 text-muted-foreground">
@@ -111,7 +113,7 @@ function MentoriaPage() {
 
           <article className="surface flex h-full flex-col rounded-[1.75rem] p-7 sm:p-9">
             <span className="eyebrow text-primary">Mentoria Social</span>
-            <h3 className="mt-4 font-display text-2xl font-semibold text-heading">
+            <h3 className="card-title mt-4">
               Desenvolvimento profissional mais acessível
             </h3>
             <p className="reading-copy mt-3 text-muted-foreground">
@@ -135,8 +137,9 @@ function MentoriaPage() {
 
       <section className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
         <div className="surface rounded-[1.75rem] px-8 py-10 md:px-12">
-          <span className="eyebrow text-support">O que você pode esperar</span>
-          <dl className="mt-6 grid gap-6 md:grid-cols-2">
+          <span className="eyebrow text-support">Na prática</span>
+          <h2 className="section-title mt-4">O que você pode esperar</h2>
+          <dl className="mt-8 grid gap-6 md:grid-cols-2">
             {FORMAT.map((f) => (
               <div key={f.label} className="border-t border-line pt-4">
                 <dt className="text-base font-semibold sm:text-[1.0625rem]">{f.label}</dt>
@@ -150,7 +153,7 @@ function MentoriaPage() {
       <section className="mx-auto max-w-6xl px-4 pb-20 pt-10 sm:px-6">
         <div className="surface rounded-[1.75rem] px-7 py-9 sm:px-9 md:px-12">
           <span className="eyebrow text-primary">Vamos conversar?</span>
-          <h2 className="mt-4 max-w-[28ch] font-display text-2xl font-semibold text-heading text-balance md:text-3xl">
+          <h2 className="section-title mt-4 max-w-[28ch]">
             Escolha o próximo passo para a sua carreira.
           </h2>
           <div className="mt-7 flex flex-col gap-3 sm:flex-row">

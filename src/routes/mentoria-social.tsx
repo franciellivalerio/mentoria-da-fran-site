@@ -163,7 +163,7 @@ function SocialMentorshipPage() {
         <div className="relative grid gap-10 lg:grid-cols-[minmax(0,1.4fr)_minmax(17rem,0.6fr)] lg:items-center">
           <div>
             <span className="eyebrow text-primary">Mentoria Social</span>
-            <h1 className="mt-5 max-w-[24ch] font-display text-4xl font-semibold leading-[1.12] tracking-tight text-balance md:text-5xl">
+            <h1 className="mt-5 max-w-[24ch] font-display text-4xl font-bold leading-[1.12] tracking-tight text-balance md:text-[3.25rem]">
               Desenvolvimento profissional acessível. Oportunidades para todos.
             </h1>
             <p className="mt-6 max-w-[54ch] text-xl font-semibold leading-snug text-heading">
@@ -214,7 +214,7 @@ function SocialMentorshipPage() {
       <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
         <div className="surface rounded-[1.75rem] p-7 sm:p-10 md:p-12">
           <span className="eyebrow text-primary">Uma mensagem da Fran</span>
-          <h2 className="mt-4 font-display text-3xl font-semibold">
+          <h2 className="section-title mt-4">
             Por que a Mentoria Social existe?
           </h2>
           <div className="reading-copy mt-6 max-w-4xl space-y-4 text-muted-foreground">
@@ -245,7 +245,7 @@ function SocialMentorshipPage() {
 
       <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
         <span className="eyebrow text-primary">Para quem é</span>
-        <h2 className="mt-4 font-display text-3xl font-semibold md:text-4xl">
+        <h2 className="section-title mt-4">
           Diferentes momentos, o mesmo direito de avançar.
         </h2>
         <p className="reading-copy mt-3 max-w-3xl text-muted-foreground">
@@ -268,7 +268,7 @@ function SocialMentorshipPage() {
       <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
         <div className="surface rounded-[1.75rem] p-7 sm:p-10 md:p-12">
           <span className="eyebrow text-primary">Desenvolvimento personalizado</span>
-          <h2 className="mt-4 font-display text-3xl font-semibold md:text-4xl">
+          <h2 className="section-title mt-4">
             O que você pode desenvolver?
           </h2>
           <p className="reading-copy mt-3 max-w-3xl text-muted-foreground">
@@ -291,7 +291,7 @@ function SocialMentorshipPage() {
 
       <section id="planos-sociais" className="mx-auto max-w-6xl scroll-mt-28 px-4 py-16 sm:px-6">
         <span className="eyebrow text-primary">Planos sociais</span>
-        <h2 className="mt-4 font-display text-3xl font-semibold md:text-4xl">
+        <h2 className="section-title mt-4">
           Escolha o acompanhamento para o seu momento.
         </h2>
         <p className="reading-copy mt-3 max-w-3xl text-muted-foreground">
@@ -301,7 +301,7 @@ function SocialMentorshipPage() {
         <div className="mt-9 grid gap-5 lg:grid-cols-2">
           {PLANS.map((item) => (
             <div key={item.id} className="glass-card flex h-full flex-col rounded-2xl p-7 sm:p-8">
-              <h3 className="font-display text-2xl font-semibold">{item.name}</h3>
+              <h3 className="card-title">{item.name}</h3>
               <p className="reading-copy mt-2 text-muted-foreground">{item.description}</p>
               <div className="mt-6">
                 <span className="font-display text-4xl text-terracotta">{item.price}</span>
@@ -332,7 +332,7 @@ function SocialMentorshipPage() {
 
       <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
         <span className="eyebrow text-primary">Como funciona</span>
-        <h2 className="mt-4 font-display text-3xl font-semibold md:text-4xl">
+        <h2 className="section-title mt-4">
           Uma jornada construída com você.
         </h2>
         <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -350,7 +350,7 @@ function SocialMentorshipPage() {
 
       <section className="mx-auto max-w-4xl px-4 pb-24 pt-14 sm:px-6">
         <span className="eyebrow text-primary">Perguntas frequentes</span>
-        <h2 className="mt-4 font-display text-3xl font-semibold md:text-4xl">
+        <h2 className="section-title mt-4">
           Dúvidas sobre a Mentoria Social
         </h2>
         <Accordion type="single" collapsible className="mt-8 space-y-3">

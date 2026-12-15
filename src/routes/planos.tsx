@@ -99,7 +99,7 @@ function PlanosPage() {
                 </span>
               )}
               <div className="md:min-h-[6.75rem]">
-                <h2 className="font-display text-xl font-semibold">{p.name}</h2>
+                <h2 className="card-title">{p.name}</h2>
                 <p className="reading-copy mt-1 text-muted-foreground">{p.tagline}</p>
               </div>
               <div className="mt-6">

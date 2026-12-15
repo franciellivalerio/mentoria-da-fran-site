@@ -26,7 +26,7 @@ export function LegalDocument({
       <section className="hero-glow mx-auto max-w-6xl px-4 pb-8 pt-14 sm:px-6 md:pb-10 md:pt-20">
         <div className="relative max-w-4xl">
           <span className="eyebrow text-primary">{eyebrow}</span>
-          <h1 className="mt-4 max-w-[22ch] font-display text-4xl font-semibold leading-[1.06] tracking-tight text-balance md:text-5xl">
+          <h1 className="mt-4 max-w-[22ch] font-display text-4xl font-bold leading-[1.06] tracking-tight text-balance md:text-[3.25rem]">
             {title}
           </h1>
           <div className="mt-6 max-w-[68ch] space-y-4 text-lg leading-[1.7] text-muted-foreground">
@@ -77,7 +77,7 @@ export function LegalSection({
 }) {
   return (
     <article id={id} className="scroll-mt-28 border-b border-line py-9 last:border-b-0 md:py-11">
-      <h2 className="font-display text-2xl font-semibold leading-tight text-heading md:text-3xl">
+      <h2 className="card-title">
         {title}
       </h2>
       <div className="mt-5 space-y-5">{children}</div>

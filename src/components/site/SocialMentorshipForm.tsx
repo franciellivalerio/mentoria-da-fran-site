@@ -138,7 +138,7 @@ export function SocialMentorshipForm({
     >
       <div className="mb-8 max-w-3xl">
         <span className="eyebrow text-primary">Seu próximo passo</span>
-        <h2 id="social-form-title" className="mt-4 font-display text-3xl font-semibold md:text-4xl">
+        <h2 id="social-form-title" className="section-title mt-4">
           Vamos construir sua próxima etapa profissional?
         </h2>
         <p className="reading-copy mt-4 text-muted-foreground">

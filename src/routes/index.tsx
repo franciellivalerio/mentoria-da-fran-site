@@ -153,7 +153,7 @@ function Index() {
               <Linkedin className="size-4" aria-hidden="true" />
               Perfil no LinkedIn
             </span>
-            <h2 className="mt-4 font-display text-2xl font-semibold tracking-tight text-heading sm:text-3xl">
+            <h2 className="card-title mt-4">
               Francielli Valério
             </h2>
             <p className="reading-copy mt-3 max-w-[54ch] text-muted-foreground">
@@ -170,7 +170,7 @@ function Index() {
 
       {/* TRAJECTORY */}
       <section className="mx-auto max-w-6xl px-4 pb-12 pt-4 sm:px-6 md:pb-16 md:pt-6">
-        <h2 className="mb-7 font-display text-3xl font-semibold tracking-tight text-heading text-balance md:text-4xl">
+        <h2 className="section-title mb-7">
           Minha trajetória
         </h2>
         <div className="surface overflow-hidden rounded-[1.75rem] px-7 py-9 sm:px-9 md:px-12 md:py-12">
@@ -266,7 +266,7 @@ function Index() {
           </div>
 
           <div className="mt-10 border-t border-line pt-8">
-            <span className="eyebrow text-support">Credenciais e experiência</span>
+            <h3 className="card-title">Credenciais e experiência</h3>
             <div className="mt-5 grid gap-4 lg:grid-cols-3">
               {EXPERIENCE_GROUPS.map(({ title, icon: Icon, tags }) => (
                 <article key={title} className="glass-card rounded-2xl p-5">
@@ -274,7 +274,7 @@ function Index() {
                     <span className="grid size-9 shrink-0 place-items-center rounded-xl bg-terracotta/12 text-terracotta ring-1 ring-terracotta/20">
                       <Icon className="size-4" strokeWidth={1.8} aria-hidden="true" />
                     </span>
-                    <h3 className="font-display text-xl font-semibold text-heading">{title}</h3>
+                    <h4 className="font-display text-xl font-semibold text-heading">{title}</h4>
                   </div>
                   <div className="mt-5 grid grid-cols-2 content-start gap-2">
                     {tags.map((tag) => {
@@ -298,7 +298,7 @@ function Index() {
                   <span className="grid size-9 shrink-0 place-items-center rounded-xl bg-terracotta/12 text-terracotta ring-1 ring-terracotta/20">
                     <Award className="size-4" strokeWidth={1.8} aria-hidden="true" />
                   </span>
-                  <h3 className="font-display text-xl font-semibold text-heading">Credenciais</h3>
+                  <h4 className="font-display text-xl font-semibold text-heading">Credenciais</h4>
                 </div>
                 <ul className="mt-5 space-y-3">
                   {CREDENTIALS.map((credential) => (
@@ -323,7 +323,7 @@ function Index() {
       {/* AREAS */}
       <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
         <div className="flex items-end justify-between">
-          <h2 className="font-display text-3xl font-semibold tracking-tight text-heading text-balance md:text-4xl">
+          <h2 className="section-title">
             Como posso te ajudar
           </h2>
           <span className="hidden text-sm text-muted-foreground md:block">
@@ -345,7 +345,7 @@ function Index() {
 
       {/* PLANS PREVIEW */}
       <section className="mx-auto max-w-6xl px-4 pb-12 sm:px-6">
-        <h2 className="mb-7 font-display text-3xl font-semibold tracking-tight text-heading text-balance md:text-4xl">
+        <h2 className="section-title mb-7">
           Planos e valores
         </h2>
         <div className="surface rounded-[1.75rem] px-7 py-9 sm:px-9 md:px-12 md:py-11">
@@ -384,7 +384,7 @@ function Index() {
       </section>
 
       <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
-        <h2 className="mb-7 font-display text-3xl font-semibold tracking-tight text-heading text-balance md:text-4xl">
+        <h2 className="section-title mb-7">
           Mentoria Social
         </h2>
         <div className="glass-card rounded-[1.75rem] px-7 py-9 sm:px-9 md:px-12 md:py-11">
@@ -406,7 +406,7 @@ function Index() {
 
       {/* HOW IT WORKS */}
       <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
-        <h2 className="mb-7 font-display text-3xl font-semibold tracking-tight text-heading text-balance md:text-4xl">
+        <h2 className="section-title mb-7">
           Como funciona a mentoria
         </h2>
         <div className="surface rounded-[1.75rem] px-7 py-9 sm:px-9 md:px-12 md:py-11">
@@ -429,7 +429,7 @@ function Index() {
 
       {/* BENEFITS + CTA */}
       <section className="mx-auto max-w-6xl px-4 py-12 pb-20 sm:px-6">
-        <h2 className="mb-7 font-display text-3xl font-semibold tracking-tight text-heading text-balance md:text-4xl">
+        <h2 className="section-title mb-7">
           Benefícios do acompanhamento
         </h2>
         <div className="grid gap-8 lg:grid-cols-12 lg:items-center">

@@ -45,7 +45,7 @@ export function TransformationMapVisual() {
       <div className="relative">
         <div className="flex items-start justify-between gap-5 border-b border-line pb-6">
           <div className="min-w-0">
-            <h2 className="font-display text-2xl font-semibold tracking-tight text-heading">
+            <h2 className="card-title">
               Mapa de transformação
             </h2>
             <p className="mt-3 max-w-[36ch] text-base leading-relaxed text-muted-foreground sm:text-[1.0625rem]">

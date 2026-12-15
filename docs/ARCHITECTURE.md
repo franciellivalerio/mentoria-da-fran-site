@@ -112,7 +112,7 @@ Não há autenticação porque não existe área privada neste projeto.
 - tipografia;
 - folha de fontes Google carregada sem bloquear a primeira pintura, com texto alternativo durante o download; a MonteCarlo local contém somente os caracteres usados na assinatura;
 - sombras e raios;
-- utilitários `surface`, `nav-glass`, `glass-card`, `primary-button`, `secondary-button`, `hero-glow`, `reading-copy` e `eyebrow`;
+- utilitários `surface`, `nav-glass`, `glass-card`, `primary-button`, `secondary-button`, `hero-glow`, `reading-copy`, `section-title`, `card-title` e `eyebrow`;
 - no celular, os cards mantêm gradientes e bordas sem `backdrop-filter`, reduzindo repinturas durante a rolagem;
 - prevenção global de overflow horizontal.
 

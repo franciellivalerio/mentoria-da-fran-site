@@ -204,7 +204,7 @@ export function PageIntro({
     <section className="hero-glow mx-auto max-w-6xl px-4 pb-8 pt-16 sm:px-6 md:pt-20">
       <div className="relative">
         <span className="eyebrow text-primary">{eyebrow}</span>
-        <h1 className="mt-4 max-w-[22ch] font-display text-4xl font-semibold leading-[1.05] tracking-tight text-balance md:text-5xl">
+        <h1 className="mt-4 max-w-[22ch] font-display text-4xl font-bold leading-[1.05] tracking-tight text-balance md:text-[3.25rem]">
           {title}
         </h1>
         {description && (
@@ -224,9 +224,9 @@ export function CtaBand() {
         <div className="absolute -right-20 -top-24 size-64 rounded-full bg-terracotta/12 blur-3xl" />
         <div className="relative">
           <span className="eyebrow text-primary">Vamos conversar?</span>
-          <p className="mt-3 max-w-[30ch] font-display text-2xl font-medium leading-snug tracking-tight md:text-3xl">
+          <h2 className="section-title mt-3 max-w-[30ch]">
             Dê o próximo passo na sua carreira com acompanhamento de verdade.
-          </p>
+          </h2>
         </div>
         <Link
           to="/contato"

@@ -2,6 +2,11 @@
 
 Este histórico usa apenas datas e commits disponíveis no Git. Não há tags ou versões semânticas; por isso as mudanças são agrupadas por data, sem números de versão inventados.
 
+## 15 de dezembro de 2026 — hierarquia dos títulos
+
+- títulos principais de seção e nomes de planos recebem maior tamanho e peso visual nas páginas públicas;
+- a página da mentoria passa a ter títulos explícitos para o método e para as informações práticas, mantendo os rótulos menores como subtítulos.
+
 ## 15 de dezembro de 2026 — modalidades na página da mentoria
 
 - a página `/mentoria` passa a apresentar tanto a mentoria convencional quanto a Mentoria Social, com formatos, valores resumidos e caminhos próprios para os detalhes;
