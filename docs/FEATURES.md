@@ -7,6 +7,7 @@
 - navegação responsiva com menu mobile;
 - pré-carregamento dos links por intenção e aviso com livro e barra animada nas transições mais lentas;
 - header sticky e footer com links institucionais e legais;
+- link para o perfil público da Fran no LinkedIn no rodapé de todas as páginas;
 - páginas públicas para home, mentoria, planos, FAQ, contato, privacidade e regras;
 - página de Mentoria Social com propósito, público, desenvolvimento, dois planos, jornada, formulário e FAQ;
 - página 404 e error boundary no cliente;
@@ -23,7 +24,8 @@ Fontes: `src/components/site/SiteLayout.tsx`, `src/routes` e `src/server.ts`.
 - oito frentes de atuação;
 - resumo dos formatos sem exibir preço, com CTA para planos e valores;
 - títulos de seção destacados fora dos cards para facilitar a leitura da trajetória, áreas de atuação, planos, Mentoria Social, método e benefícios;
-- resumo da metodologia e benefícios.
+- resumo da metodologia e benefícios;
+- links para conhecer o perfil da Fran no LinkedIn na abertura e na seção de trajetória.
 
 Fonte: `src/routes/index.tsx`, `CareerStrategyMapVisual.tsx` e `TransformationMapVisual.tsx`.
 
@@ -60,6 +62,7 @@ Fonte: `src/routes/mentoria-social.tsx`, `src/components/site/SocialMentorshipFo
 - validação de obrigatoriedade;
 - avisos inline e toast;
 - composição de e-mail no Gmail;
+- link para conhecer o perfil da Fran no LinkedIn;
 - aviso de não armazenamento.
 
 Fonte: `GeneralContactPage` em `src/routes/contato.tsx`.

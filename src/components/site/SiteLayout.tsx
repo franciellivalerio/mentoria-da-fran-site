@@ -1,6 +1,7 @@
 import { Link } from "@tanstack/react-router";
-import { Menu, Moon, Sun, X } from "lucide-react";
+import { Linkedin, Menu, Moon, Sun, X } from "lucide-react";
 import { useEffect, useState, type ReactNode } from "react";
+import { LINKEDIN_PROFILE_URL } from "@/lib/social";
 
 const NAV = [
   { to: "/mentoria", label: "Mentoria", search: {} },
@@ -160,6 +161,16 @@ export function SiteLayout({ children }: { children: ReactNode }) {
                   {n.label}
                 </Link>
               ))}
+              <a
+                href={LINKEDIN_PROFILE_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 hover:text-foreground"
+                aria-label="Conheça a Fran no LinkedIn"
+              >
+                <Linkedin className="size-4" aria-hidden="true" />
+                LinkedIn da Fran
+              </a>
             </div>
           </div>
           <div className="mt-6 flex flex-col items-center justify-between gap-3 border-t border-line pt-5 text-center sm:flex-row sm:text-left">

@@ -1,8 +1,9 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { Award, CheckCircle2, Compass, Database } from "lucide-react";
+import { Award, CheckCircle2, Compass, Database, Linkedin } from "lucide-react";
 import { CareerStrategyMapVisual } from "@/components/site/CareerStrategyMapVisual";
 import { SiteLayout } from "@/components/site/SiteLayout";
 import { TransformationMapVisual } from "@/components/site/TransformationMapVisual";
+import { LINKEDIN_PROFILE_URL } from "@/lib/social";
 
 const TITLE = "Mentoria da Fran — Mentoria de carreira 1 a 1";
 const DESC =
@@ -118,6 +119,15 @@ function Index() {
                 Conhecer como funciona
               </Link>
             </div>
+            <a
+              href={LINKEDIN_PROFILE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-label mt-5 inline-flex items-center gap-2 text-sm font-semibold text-primary underline-offset-4 transition-colors hover:text-foreground hover:underline"
+            >
+              <Linkedin className="size-4" aria-hidden="true" />
+              Conheça minha trajetória no LinkedIn
+            </a>
           </div>
           <div>
             <TransformationMapVisual />
@@ -210,6 +220,15 @@ function Index() {
                   .
                 </p>
               </div>
+              <a
+                href={LINKEDIN_PROFILE_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-label mt-7 inline-flex items-center gap-2 text-sm font-semibold text-primary underline-offset-4 transition-colors hover:text-foreground hover:underline"
+              >
+                <Linkedin className="size-4" aria-hidden="true" />
+                Veja meu perfil no LinkedIn
+              </a>
             </div>
           </div>
 

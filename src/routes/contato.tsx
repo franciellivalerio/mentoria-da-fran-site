@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { CircleAlert, Mail, MessageCircle } from "lucide-react";
+import { CircleAlert, Linkedin, Mail, MessageCircle } from "lucide-react";
 import { useState } from "react";
 import { toast } from "sonner";
 import { PageIntro, SiteLayout } from "@/components/site/SiteLayout";
@@ -8,6 +8,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import { Toaster } from "@/components/ui/sonner";
 import { AVAILABLE_DAYS, AVAILABLE_TIMES, whatsappUrl } from "@/lib/contact";
+import { LINKEDIN_PROFILE_URL } from "@/lib/social";
 
 const TITLE = "Contato — Mentoria da Fran";
 const DESC =
@@ -160,6 +161,18 @@ function GeneralContactPage() {
         title="Como posso ajudar?"
         description="Envie sua mensagem para dúvidas, parcerias, convites ou outros assuntos. Ao continuar, abriremos o Gmail para você revisar e enviar."
       />
+
+      <div className="mx-auto max-w-3xl px-4 sm:px-6">
+        <a
+          href={LINKEDIN_PROFILE_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="font-label inline-flex items-center gap-2 text-sm font-semibold text-primary underline-offset-4 transition-colors hover:text-foreground hover:underline"
+        >
+          <Linkedin className="size-4" aria-hidden="true" />
+          Conheça a Fran no LinkedIn
+        </a>
+      </div>
 
       <section className="mx-auto max-w-3xl px-4 py-8 pb-20 sm:px-6">
         <div className="surface rounded-[1.75rem] p-6 sm:p-8 md:p-10">

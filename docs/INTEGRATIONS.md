@@ -38,6 +38,13 @@ O alvo Cloudflare anterior foi substituído. `vite.config.ts` desabilita explici
 - Não há OAuth, token, envio pelo servidor ou confirmação de entrega.
 - O usuário pode precisar autenticar-se no Google e precisa enviar a mensagem manualmente.
 
+## LinkedIn
+
+**Estado:** links externos para o perfil público da Fran; não usa API.
+
+- A URL do perfil é definida em `src/lib/social.ts` e aparece na home, na página de contato geral e no rodapé.
+- Os links abrem em nova aba com `noopener noreferrer`.
+
 ## Google Fonts
 
 **Estado:** implementada.
