@@ -25,7 +25,7 @@ Fontes: `src/components/site/SiteLayout.tsx`, `src/routes` e `src/server.ts`.
 - resumo dos formatos sem exibir preço, com CTA para planos e valores;
 - títulos de seção destacados fora dos cards para facilitar a leitura da trajetória, áreas de atuação, planos, Mentoria Social, método e benefícios;
 - resumo da metodologia e benefícios;
-- links para conhecer o perfil da Fran no LinkedIn na abertura e na seção de trajetória.
+- destaque visual com foto e resumo do perfil público da Fran no LinkedIn antes da seção de trajetória, além de um link na própria trajetória.
 
 Fonte: `src/routes/index.tsx`, `CareerStrategyMapVisual.tsx` e `TransformationMapVisual.tsx`.
 

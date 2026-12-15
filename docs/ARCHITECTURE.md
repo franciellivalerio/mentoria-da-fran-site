@@ -39,6 +39,7 @@ public/
   apple-touch-icon.png        ícone para atalhos em dispositivos Apple
   fonts/MonteCarlo-Fran.ttf    fonte local reduzida da assinatura
   og-image.png|svg            card social
+  fran-linkedin-profile.jpg   foto pública da Fran no destaque do LinkedIn da home
   robots.txt                  regras para crawlers
 
 src/

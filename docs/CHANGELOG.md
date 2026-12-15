@@ -4,7 +4,8 @@ Este histórico usa apenas datas e commits disponíveis no Git. Não há tags ou
 
 ## 15 de dezembro de 2026 — perfil profissional da Fran
 
-- link público para o LinkedIn da Fran na abertura e na trajetória da home, na página de contato geral e no rodapé de todas as páginas.
+- link público para o LinkedIn da Fran na trajetória da home, na página de contato geral e no rodapé de todas as páginas.
+- o link da abertura foi substituído por um destaque com foto e resumo do perfil, posicionado antes de “Minha trajetória”.
 
 ## 2 de dezembro de 2026 — estabilidade visual do tema
 

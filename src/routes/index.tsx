@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { Award, CheckCircle2, Compass, Database, Linkedin } from "lucide-react";
+import { ArrowUpRight, Award, CheckCircle2, Compass, Database, Linkedin } from "lucide-react";
 import { CareerStrategyMapVisual } from "@/components/site/CareerStrategyMapVisual";
 import { SiteLayout } from "@/components/site/SiteLayout";
 import { TransformationMapVisual } from "@/components/site/TransformationMapVisual";
@@ -119,20 +119,53 @@ function Index() {
                 Conhecer como funciona
               </Link>
             </div>
-            <a
-              href={LINKEDIN_PROFILE_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="font-label mt-5 inline-flex items-center gap-2 text-sm font-semibold text-primary underline-offset-4 transition-colors hover:text-foreground hover:underline"
-            >
-              <Linkedin className="size-4" aria-hidden="true" />
-              Conheça minha trajetória no LinkedIn
-            </a>
           </div>
           <div>
             <TransformationMapVisual />
           </div>
         </div>
+      </section>
+
+      {/* LINKEDIN PROFILE */}
+      <section className="mx-auto max-w-6xl px-4 pb-12 pt-4 sm:px-6 md:pb-16 md:pt-6">
+        <a
+          href={LINKEDIN_PROFILE_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Conheça o perfil profissional de Francielli Valério no LinkedIn"
+          className="surface group grid overflow-hidden rounded-[1.75rem] transition-transform hover:-translate-y-1 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary md:grid-cols-[minmax(15rem,0.36fr)_minmax(0,1fr)]"
+        >
+          <div className="relative flex min-h-52 items-center justify-center overflow-hidden bg-gradient-to-br from-sand/75 via-cream/70 to-terracotta/25 p-8 dark:from-coffee dark:via-espresso dark:to-terracotta/20">
+            <div className="absolute -left-12 -top-16 size-44 rounded-full border border-coffee/10 dark:border-cream/10" />
+            <div className="absolute -bottom-24 -right-12 size-60 rounded-full border border-coffee/10 dark:border-cream/10" />
+            <img
+              src="/fran-linkedin-profile.jpg"
+              alt="Francielli Valério sorrindo"
+              width="400"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              className="relative size-36 rounded-full object-cover ring-4 ring-card shadow-card sm:size-40"
+            />
+          </div>
+          <div className="flex flex-col justify-center px-7 py-8 sm:px-9 md:px-12 md:py-10">
+            <span className="font-label inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-primary">
+              <Linkedin className="size-4" aria-hidden="true" />
+              Perfil no LinkedIn
+            </span>
+            <h2 className="mt-4 font-display text-2xl font-semibold tracking-tight text-heading sm:text-3xl">
+              Francielli Valério
+            </h2>
+            <p className="reading-copy mt-3 max-w-[54ch] text-muted-foreground">
+              Engenheira de Dados Databricks · Microsoft Azure Cloud · PySpark · Python · SQL · IA
+              Generativa
+            </p>
+            <span className="font-label mt-6 inline-flex items-center gap-2 text-sm font-semibold text-primary group-hover:underline group-hover:underline-offset-4">
+              Ver perfil completo
+              <ArrowUpRight className="size-4" aria-hidden="true" />
+            </span>
+          </div>
+        </a>
       </section>
 
       {/* TRAJECTORY */}
