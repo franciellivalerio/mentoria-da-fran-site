@@ -90,7 +90,7 @@ function MentoriaPage() {
 
         <div className="mt-8 grid gap-5 lg:grid-cols-2">
           <article className="surface flex h-full flex-col rounded-[1.75rem] p-7 sm:p-9">
-            <h3 className="card-title">Mentoria convencional</h3>
+            <h3 className="card-title">Mentoria Convencional</h3>
             <p className="mt-3 font-label text-lg leading-snug text-muted-foreground sm:text-xl">
               Orientação para cada etapa da carreira
             </p>

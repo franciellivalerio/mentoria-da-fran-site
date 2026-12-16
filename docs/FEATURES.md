@@ -33,7 +33,7 @@ Fonte: `src/routes/index.tsx`, `CareerStrategyMapVisual.tsx` e `TransformationMa
 
 - diagnóstico, plano de ação e acompanhamento;
 - apresentação das modalidades convencional e social, com duração, planos, valores resumidos e links para os detalhes de cada uma;
-- nos cards de modalidades, “Mentoria convencional” e “Mentoria Social” são os títulos; as frases explicativas aparecem como subtítulos;
+- nos cards de modalidades, “Mentoria Convencional” e “Mentoria Social” são os títulos; as frases explicativas aparecem como subtítulos;
 - formato online, atividades entre sessões e público indicado;
 - CTAs para interesse na mentoria convencional e para conhecer a Mentoria Social.
 
