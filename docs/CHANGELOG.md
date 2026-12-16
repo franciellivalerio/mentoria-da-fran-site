@@ -2,6 +2,10 @@
 
 Este histórico usa apenas datas e commits disponíveis no Git. Não há tags ou versões semânticas; por isso as mudanças são agrupadas por data, sem números de versão inventados.
 
+## 15 de dezembro de 2026 — títulos das modalidades
+
+- os cards da página `/mentoria` passam a destacar “Mentoria convencional” e “Mentoria Social” como títulos, com as frases de apresentação em subtítulos.
+
 ## 15 de dezembro de 2026 — hierarquia dos títulos
 
 - títulos principais de seção e nomes de planos recebem maior tamanho e peso visual nas páginas públicas;

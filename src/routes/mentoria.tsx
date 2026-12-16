@@ -90,11 +90,11 @@ function MentoriaPage() {
 
         <div className="mt-8 grid gap-5 lg:grid-cols-2">
           <article className="surface flex h-full flex-col rounded-[1.75rem] p-7 sm:p-9">
-            <span className="eyebrow text-support">Mentoria convencional</span>
-            <h3 className="card-title mt-4">
+            <h3 className="card-title">Mentoria convencional</h3>
+            <p className="mt-3 font-label text-lg leading-snug text-muted-foreground sm:text-xl">
               Orientação para cada etapa da carreira
-            </h3>
-            <p className="reading-copy mt-3 text-muted-foreground">
+            </p>
+            <p className="reading-copy mt-4 text-muted-foreground">
               Encontros individuais e on-line para uma necessidade pontual ou um acompanhamento
               contínuo, com atividades e materiais conforme o plano escolhido.
             </p>
@@ -112,11 +112,11 @@ function MentoriaPage() {
           </article>
 
           <article className="surface flex h-full flex-col rounded-[1.75rem] p-7 sm:p-9">
-            <span className="eyebrow text-primary">Mentoria Social</span>
-            <h3 className="card-title mt-4">
+            <h3 className="card-title">Mentoria Social</h3>
+            <p className="mt-3 font-label text-lg leading-snug text-muted-foreground sm:text-xl">
               Desenvolvimento profissional mais acessível
-            </h3>
-            <p className="reading-copy mt-3 text-muted-foreground">
+            </p>
+            <p className="reading-copy mt-4 text-muted-foreground">
               A mesma dedicação e personalização em encontros individuais de 30 minutos, com valores
               pensados para ampliar o acesso à orientação de carreira.
             </p>
